@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T04:13:31Z",
+  "generated_at": "2026-12-28T20:00:00Z",
   "timezone": "Asia/Dhaka",
-  "elapsed_seconds": 0.2,
+  "elapsed_seconds": 0.6,
   "sources": [
     {
       "name": "BroadcastAtlas",
       "url": "https://broadcastatlas.com/guide.xml.gz",
       "status": "ok",
-      "bytes": 1022574,
+      "bytes": 1179934,
       "channels_seen": 0,
-      "programmes_seen": 26314,
-      "matched_channels": 70,
+      "programmes_seen": 32901,
+      "matched_channels": 72,
       "error": "",
-      "from_cache": true
+      "from_cache": false
     }
   ],
-  "matched_channels": 70,
+  "matched_channels": 72,
   "catalog_channels": 94,
-  "programme_count": 2877,
+  "programme_count": 3524,
   "note": "Channels without a matching upstream guide entry have no EPG data; the UI shows them as unavailable."
 }
