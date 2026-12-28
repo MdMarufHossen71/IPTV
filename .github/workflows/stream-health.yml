@@ -112,27 +112,14 @@ jobs:
       - name: Stage site
         run: python scripts/stage_site.py
 
-      - name: Check Cloudflare secrets
-        id: cf-check
-        env:
-          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCOUNT" ]; then
-            echo "configured=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "configured=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::Cloudflare Pages secrets (CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID) are not configured; skipping production deployment. See docs/AUTOMATION.md."
-          fi
-
       - name: Deploy to Cloudflare Pages
         id: cf-deploy
-        if: steps.cf-check.outputs.configured == 'true'
-        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy _site --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT_NAME || 'iptv' }} --branch=${{ github.ref_name }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PAGES_PROJECT_NAME: ${{ vars.CLOUDFLARE_PAGES_PROJECT_NAME || 'iptv' }}
+          CF_BRANCH: main
+        run: bash scripts/deploy_pages.sh _site
 
       - name: Deploy to GitHub Pages (optional backup)
         if: vars.ENABLE_GITHUB_PAGES == 'true'
@@ -156,5 +143,5 @@ jobs:
             echo "## Deployment"
             echo "- Trigger: ${{ github.event_name }}"
             echo "- Health data changed: ${{ needs.check.outputs.changed }}"
-            echo "- Cloudflare configured: ${{ steps.cf-check.outputs.configured }}"
+            echo "- Cloudflare project: ${{ vars.CLOUDFLARE_PAGES_PROJECT_NAME || 'iptv' }} (branch main)"
           } >> "$GITHUB_STEP_SUMMARY"

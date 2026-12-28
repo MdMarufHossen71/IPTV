@@ -74,7 +74,12 @@ from streams import (  # noqa: E402
 )
 
 SCHEMA_VERSION = 3
-PAGES_BASE_URL = "https://MdMarufHossen71.github.io/IPTV/"
+import os as _os
+_PROJECT = _os.environ.get("CLOUDFLARE_PAGES_PROJECT_NAME", "iptv").strip() or "iptv"
+_DEFAULT_BASE = f"https://{_PROJECT}.pages.dev/"
+PAGES_BASE_URL = _os.environ.get("IPTV_PUBLIC_BASE_URL", _DEFAULT_BASE).strip()
+if not PAGES_BASE_URL.endswith("/"):
+    PAGES_BASE_URL += "/"
 EPG_URL = PAGES_BASE_URL + "epg.xml"
 
 # Backward-compatible view: url = preferred stream, fallback_urls = the rest

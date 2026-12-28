@@ -562,10 +562,10 @@ def update_channels_file(channels_path: Path, checked_at: str) -> int:
             availability.get("status"), "unverified"
         )
     _write_json(channels_path, channels)
-    playlist = generate_m3u(channels, epg_url="https://MdMarufHossen71.github.io/IPTV/epg.xml")
+    playlist = generate_m3u(channels, epg_url=os.environ.get("IPTV_PUBLIC_BASE_URL","https://iptv.pages.dev/").rstrip("/")+"/epg.xml")
     (ROOT / "playlist.m3u").write_text(playlist, encoding="utf-8", newline="\n")
     all_playlist = generate_all_streams_m3u(
-        channels, epg_url="https://MdMarufHossen71.github.io/IPTV/epg.xml"
+        channels, epg_url=os.environ.get("IPTV_PUBLIC_BASE_URL","https://iptv.pages.dev/").rstrip("/")+"/epg.xml"
     )
     (ROOT / "playlist-all.m3u").write_text(all_playlist, encoding="utf-8", newline="\n")
     return len(channels)
