@@ -89,7 +89,10 @@ authorization is missing.
 3. Create an API token: **My Profile → API Tokens → Create Token →
    Custom token** with permission **Account · Cloudflare Pages · Edit**,
    scoped to your account. (Account API tokens are the least-privilege
-   option for Pages deploys.)
+   option for Pages deploys.) The token must belong to the **same Cloudflare
+   account** that owns the `iptv` Pages project. Verify locally with:
+   `npx wrangler pages deployment list --project-name=iptv` (it must not
+   say "Project not found").
 4. In GitHub: repo **Settings → Secrets and variables → Actions** →
    add repository secrets:
    - `CLOUDFLARE_API_TOKEN` = the token above

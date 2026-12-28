@@ -89,6 +89,44 @@ is an explicit step — see docs/AUTOMATION.md). Timestamps are rounded to
 the hour in CI, so a rerun with unchanged upstream data produces no diff
 and no commit.
 
+## Upstream Projects and Acknowledgements
+
+All upstream projects studied for this platform are listed below with their
+actual integration status. `SOURCES.md` remains the detailed source, license
+and attribution record; this table intentionally does not claim integration
+where only research or reference was performed.
+
+| Project | Repository link | Purpose | Integration status | License |
+| --- | --- | --- | --- | --- |
+| iptv-org/iptv | https://github.com/iptv-org/iptv | Public stream URLs (API `streams.json` and BD country playlist) | Integrated | Unlicense |
+| iptv-org/api | https://github.com/iptv-org/api | Channel metadata: names/aliases, tvg-ids, countries, categories, languages, logos, blocklist | Integrated | Unlicense |
+| iptv-org/database | https://github.com/iptv-org/database | Upstream database behind the iptv-org API (data lineage via the API; no independent adapter) | Integrated (via API) | Unlicense |
+| iptv-org/epg | https://github.com/iptv-org/epg | EPG source discovery; the configured feed is BroadcastAtlas | Reference (discovery) | Unlicense |
+| BroadcastAtlas guide | https://broadcastatlas.com/guide.xml.gz | XMLTV programme data filtered to catalog channels | Integrated (feed, not a GitHub repo) | See broadcastatlas.com |
+| BTV official streams | https://www.btvlive.gov.bd | Two manually curated channels (BTV National, BTV World) | Integrated | Public broadcaster website |
+| video-dev/hls.js | https://github.com/video-dev/hls.js | HLS playback library (pinned CDN, v1.5.14) | Integrated | Apache-2.0 |
+| Rakib49/Rakibiptv | https://github.com/Rakib49/Rakibiptv | Former catalog containing expired tokenized links | Reference only (not used) | No license file |
+| fanmingming/live | https://github.com/fanmingming/live | Community live-TV list | Reference only (GPL-3.0, not reused) | GPL-3.0 |
+| Guovin/iptv-api | https://github.com/Guovin/iptv-api | IPTV aggregation API | Reference only (AGPL-3.0) | AGPL-3.0 |
+| lizongying/my-tv | https://github.com/lizongying/my-tv | Live TV channel list | Reference only (stale, no license) | No license file |
+| iptv-org/awesome-iptv | https://github.com/iptv-org/awesome-iptv | Curated IPTV link list | Reference only | No license detected |
+| 4gray/iptvnator | https://github.com/4gray/iptvnator | Desktop/web player UX reference | Reference only | MIT |
+| imDazui/Tvlist-awesome-m3u-m3u8 | https://github.com/imDazui/Tvlist-awesome-m3u-m3u8 | Curated M3U/M3U8 list | Reference only | No license file |
+| Free-TV/IPTV | https://github.com/Free-TV/IPTV | Community IPTV playlist | Reference only (no license) | No license file |
+| kristofferR/IPTVChecker | https://github.com/kristofferR/IPTVChecker | Stream checker reference | Reference only | MIT |
+| zhimin-dev/iptv-checker | https://github.com/zhimin-dev/iptv-checker | Stream checker reference | Reference only | MIT |
+| xyzs996/iptv-doctor | https://github.com/xyzs996/iptv-doctor | Stream checker reference | Reference only | MIT |
+| clappr/clappr | https://github.com/clappr/clappr | Player reference | Reference only | BSD-3-Clause |
+| videojs/video.js | https://github.com/videojs/video.js | Player reference | Reference only | NOASSERTION (BSD-style) |
+| XMLTV/xmltv | https://github.com/XMLTV/xmltv | XMLTV format specification reference | Reference only | GPL-2.0 |
+| ektotv/xmltv | https://github.com/ektotv/xmltv | XMLTV tooling reference | Reference only | MIT |
+| freearhey/iptv-playlist-parser | https://github.com/freearhey/iptv-playlist-parser | M3U parsing reference | Reference only (original parser implemented) | MIT |
+| m3ue/m3u-editor | https://github.com/m3ue/m3u-editor | M3U editor reference | Reference only (non-commercial, not used) | CC BY-NC-SA 4.0 |
+| Threadfin/Threadfin | https://github.com/Threadfin/Threadfin | Self-hosted M3U server reference | Reference only (server-less design) | MIT |
+
+Site code and assets are MIT; channel/stream metadata is attributed
+per-source in `channels.json` and documented in `SOURCES.md`.
+
 ## Legal & safety policy
 
 Only publicly available, free-to-view streams are published. The build
