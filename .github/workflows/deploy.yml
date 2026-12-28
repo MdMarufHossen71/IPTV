@@ -112,6 +112,12 @@ jobs:
         id: gh-pages-deploy
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
 
+      - name: Require a real deployment
+        if: steps.cf-check.outputs.configured != 'true' && vars.ENABLE_GITHUB_PAGES != 'true'
+        run: |
+          echo "::error::No hosting deployment occurred: Cloudflare secrets are missing and GitHub Pages backup is disabled."
+          exit 1
+
       - name: Deployment summary
         if: always()
         run: |
@@ -120,4 +126,7 @@ jobs:
             echo "- Trigger: ${{ github.event_name }}"
             echo "- Cloudflare configured: ${{ steps.cf-check.outputs.configured }}"
             echo "- GitHub Pages backup enabled: ${{ vars.ENABLE_GITHUB_PAGES == 'true' }}"
+            if [ "${{ steps.cf-check.outputs.configured }}" != "true" ]; then
+              echo "- Cloudflare production deployment: SKIPPED (missing secrets)"
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
