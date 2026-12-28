@@ -1,0 +1,616 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-12-28T04:13:29Z",
+  "note": "Rejected, quarantined and deduplicated items. URLs are redacted (query values and token-like path segments removed).",
+  "count": 68,
+  "items": [
+    {
+      "kind": "curated_channel_unresolved",
+      "id": "CNAInternational.sg",
+      "name": "CNA International",
+      "code": "no_allowed_stream",
+      "reason": "No policy-compliant HTTPS stream found for curated channel",
+      "source": "curated-selection"
+    },
+    {
+      "kind": "curated_channel_unresolved",
+      "id": "ClubbingTV.us",
+      "name": "Clubbing TV",
+      "code": "no_allowed_stream",
+      "reason": "No policy-compliant HTTPS stream found for curated channel",
+      "source": "curated-selection"
+    },
+    {
+      "kind": "curated_channel_unresolved",
+      "id": "TBN.us",
+      "name": "TBN",
+      "code": "no_allowed_stream",
+      "reason": "No policy-compliant HTTPS stream found for curated channel",
+      "source": "curated-selection"
+    },
+    {
+      "kind": "curated_channel_unresolved",
+      "id": "3ABNEnglish.us",
+      "name": "3ABN English",
+      "code": "no_allowed_stream",
+      "reason": "No policy-compliant HTTPS stream found for curated channel",
+      "source": "curated-selection"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "btv-chattogram",
+      "name": "BTV Chattogram",
+      "url": "https://bozztv.com/[redacted].m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "channel-i",
+      "name": "Channel i",
+      "url": "https://bozztv.com/rongo/rongo-ChannelI/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "ntv-bd",
+      "name": "NTV Bangladesh",
+      "url": "https://bozztv.com/rongo/rongo-NTV/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "rtv-bd",
+      "name": "RTV",
+      "url": "https://bozztv.com/rongo/rongo-RTV/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "desh-tv",
+      "name": "Desh TV",
+      "url": "https://bozztv.com/rongo/rongo-DeshTV/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "independent-tv",
+      "name": "Independent TV",
+      "url": "https://bozztv.com/[redacted].m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "somoy-tv",
+      "name": "Somoy TV",
+      "url": "https://bozztv.com/rongo/rongo-somoy/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "jamuna-tv",
+      "name": "Jamuna TV",
+      "url": "https://bozztv.com/[redacted].m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "atn-bangla",
+      "name": "ATN Bangla",
+      "url": "https://tvsen7.aynaott.com/atnbangla/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "atn-news",
+      "name": "ATN News",
+      "url": "https://bozztv.com/rongo/rongo-ATNNews/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "atn-music",
+      "name": "ATN Music",
+      "url": "https://app.ncare.live/[redacted].stream/playlist.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: app.ncare.live",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "ekattor-tv",
+      "name": "Ekattor TV",
+      "url": "https://tvsen7.aynaott.com/ekattor/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "news24-bd",
+      "name": "News24 Bangladesh",
+      "url": "https://bozztv.com/rongo/rongo-News24HD/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "maasranga-tv",
+      "name": "Maasranga TV",
+      "url": "https://tvsen7.aynaott.com/maasranga/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "gazi-tv",
+      "name": "Gazi TV",
+      "url": "https://tvsen7.aynaott.com/gtv/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "channel-24",
+      "name": "Channel 24",
+      "url": "https://bozztv.com/[redacted].m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "dbc-news",
+      "name": "DBC News",
+      "url": "https://tvsen6.aynaott.com/dbcnews/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "sangsad-tv",
+      "name": "Sangsad TV",
+      "url": "https://bozztv.com/[redacted].m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "mohona-tv",
+      "name": "Mohona TV",
+      "url": "https://bozztv.com/rongo/rongo-MohonaTV/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "tsports-bd",
+      "name": "T Sports",
+      "url": "https://tvsen7.aynaott.com/tsportshd/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "ananda-tv-bd",
+      "name": "Ananda TV",
+      "url": "https://bozztv.com/rongo/rongo-AnandaTV/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "green-tv-bd",
+      "name": "Green TV",
+      "url": "https://app.ncare.live/[redacted].stream/live-orgin/greentv.stream/playlist.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: app.ncare.live",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "movie-bangla",
+      "name": "Movie Bangla",
+      "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8",
+      "code": "private_panel_path",
+      "reason": "URL looks like a private IPTV panel path",
+      "source": "iptv-org/iptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "eurosport",
+      "name": "Eurosport",
+      "url": "https://fl5.moveonjoy.com/Eurosport_1/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "telemundo",
+      "name": "Telemundo",
+      "url": "",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "cartoon-network-bd",
+      "name": "Cartoon Network",
+      "url": "http://198.195.239.50:8095/CartoonNetwork/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "discovery-kids",
+      "name": "Discovery Kids",
+      "url": "http://198.195.239.50:8095/DiscoveryKids/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "buddhist-tv-bd",
+      "name": "Buddhist TV",
+      "url": "https://tvsen7.aynaott.com/buddhisttv/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "islamic-tv-bd",
+      "name": "Islamic TV Bangladesh",
+      "url": "https://tvsen7.aynaott.com/islamictv/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "discovery",
+      "name": "Discovery Channel",
+      "url": "http://198.195.239.50:8095/Discovery/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "nat-geo",
+      "name": "National Geographic",
+      "url": "http://198.195.239.50:8095/NationalGeographic/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "star-movies",
+      "name": "Star Movies",
+      "url": "http://198.195.239.50:8095/StarMovies/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "sony-max",
+      "name": "Sony MAX",
+      "url": "http://198.195.239.50:8095/SonyMAX/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "star-plus",
+      "name": "Star Plus",
+      "url": "http://198.195.239.50:8095/StarPlus/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "zee-tv",
+      "name": "Zee TV",
+      "url": "http://198.195.239.50:8095/ZeeTV/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "sony-tv",
+      "name": "Sony TV",
+      "url": "http://198.195.239.50:8095/SonyTv/index.m3u8",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "atn-music-360p",
+      "name": "ATN Music (360p)",
+      "url": "https://app.ncare.live/[redacted].stream/playlist.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: app.ncare.live",
+      "source": "iptv-org/iptv (BD)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "news-24",
+      "name": "News 24 (1080p)",
+      "url": "https://bozztv.com/rongo/rongo-News24HD/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv (BD)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "somoy-news-tv",
+      "name": "Somoy News TV (1080p)",
+      "url": "https://bozztv.com/rongo/rongo-somoy/index.m3u8",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: bozztv.com",
+      "source": "iptv-org/iptv (BD)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "btv-ctg",
+      "name": "BTV CTG",
+      "url": "https://tvsen6.aynaott.com/btvctg/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "ntv",
+      "name": "NTV",
+      "url": "https://tvsen5.aynaott.com/ntvbd/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen5.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "bangla-vision",
+      "name": "Bangla Vision",
+      "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen5.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "etv",
+      "name": "ETV",
+      "url": "https://tvsen6.aynaott.com/etv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "deepto-tv",
+      "name": "Deepto TV",
+      "url": "https://tvsen5.aynaott.com/DeeptoTVHD/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen5.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "channel-9",
+      "name": "Channel 9",
+      "url": "https://tvsen6.aynaott.com/channel9/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "asian-tv",
+      "name": "Asian TV",
+      "url": "https://tvsen6.aynaott.com/asiantv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "sa-tv",
+      "name": "SA TV",
+      "url": "https://tvsen6.aynaott.com/satv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "bangla-tv",
+      "name": "Bangla TV",
+      "url": "https://tvsen6.aynaott.com/banglatv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "my-tv",
+      "name": "My TV",
+      "url": "https://tvsen6.aynaott.com/mytv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "global-tv",
+      "name": "Global TV",
+      "url": "https://tvsen6.aynaott.com/globaltvhd/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "bijoy-tv",
+      "name": "Bijoy TV",
+      "url": "https://tvsen6.aynaott.com/bijoytv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "nexus-tv",
+      "name": "NEXUS TV",
+      "url": "https://tvsen6.aynaott.com/nexustv/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "abc-news",
+      "name": "ABC News",
+      "url": "https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "bek-tv-news",
+      "name": "BEK TV News",
+      "url": "https://cdn3.wowza.com/[redacted]:BEKPRIMEeast.smil/playlist.m3u8",
+      "code": "opaque_path_token",
+      "reason": "URL contains an opaque token-like path segment",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "news-24-bd",
+      "name": "News 24 BD",
+      "url": "https://tvsen6.aynaott.com/news24/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "cnn",
+      "name": "CNN",
+      "url": "https://tvsen6.aynaott.com/cnn/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "anb-news",
+      "name": "ANB News",
+      "url": "https://tvsen6.aynaott.com/ANB_News/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "news-1-india",
+      "name": "News 1 India",
+      "url": "https://tvsen6.aynaott.com/News1India/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "sadhna-prime-news",
+      "name": "Sadhna Prime News",
+      "url": "https://tvsen6.aynaott.com/SadhnaPrimeNews/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "hindi-khabar",
+      "name": "Hindi Khabar",
+      "url": "https://tvsen7.aynaott.com/HindiKhabar/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen7.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "ptv-sports",
+      "name": "PTV Sports",
+      "url": "https://tvsen5.aynaott.com/PtvSports/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen5.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "a-sports",
+      "name": "A sports",
+      "url": "https://tvsen6.aynaott.com/asports/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "golf-channel",
+      "name": "Golf Channel",
+      "url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_host",
+      "reason": "Host is blocked by policy: tvsen6.aynaott.com",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    },
+    {
+      "kind": "legacy_channel_quarantined",
+      "id": "fox-sports-2",
+      "name": "Fox Sports 2",
+      "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=REDACTED&token=REDACTED&u=REDACTED",
+      "code": "blocked_channel",
+      "reason": "Channel is on the subscription-only blocklist",
+      "source": "Rakib49/Rakibiptv (aynaott)"
+    }
+  ]
+}

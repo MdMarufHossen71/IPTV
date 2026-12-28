@@ -1,0 +1,523 @@
+{
+  "description": "Curated selection of iptv-org channel IDs. Only policy-compliant public HTTPS streams are published. Order is not significant; Bangladesh channels receive priority in the generated catalog.",
+  "updated": "2026-12-27",
+  "channels": [
+    {
+      "id": "BoishakhiTV.bd",
+      "categories": [
+        "Entertainment",
+        "General"
+      ],
+      "category": "Entertainment",
+      "priority": 90
+    },
+    {
+      "id": "DurontoTV.bd",
+      "priority": 90
+    },
+    {
+      "id": "EkhonTV.bd",
+      "categories": [
+        "News"
+      ],
+      "category": "News",
+      "priority": 90
+    },
+    {
+      "id": "EkusheyTV.bd",
+      "priority": 90
+    },
+    {
+      "id": "MadaniChannelBangla.bd",
+      "priority": 90
+    },
+    {
+      "id": "RajdhaniTV.bd",
+      "categories": [
+        "News"
+      ],
+      "category": "News",
+      "priority": 90
+    },
+    {
+      "id": "VoktaTV.bd",
+      "priority": 90
+    },
+    {
+      "id": "DeshiTV.ca",
+      "categories": [
+        "Entertainment",
+        "General"
+      ],
+      "category": "Entertainment",
+      "priority": 85
+    },
+    {
+      "id": "BBCNews.uk",
+      "prefer": [
+        "vs-hls-push-ww-live.akamaized.net"
+      ],
+      "priority": 60
+    },
+    {
+      "id": "DW.de",
+      "feed_languages": [
+        "eng"
+      ],
+      "prefer": [
+        "dwamdstream102.akamaized.net"
+      ],
+      "name": "DW English",
+      "languages": [
+        "English"
+      ],
+      "priority": 60
+    },
+    {
+      "id": "France24.fr",
+      "feed_languages": [
+        "eng"
+      ],
+      "prefer": [
+        "live.france24.com"
+      ],
+      "name": "France 24 English",
+      "languages": [
+        "English"
+      ],
+      "priority": 60
+    },
+    {
+      "id": "AlJazeera.qa",
+      "feed_languages": [
+        "eng"
+      ],
+      "prefer": [
+        "live-hls-web-aje.getaj.net",
+        "live-hls-apps-aje-fa.getaj.net"
+      ],
+      "name": "Al Jazeera English",
+      "languages": [
+        "English"
+      ],
+      "priority": 60
+    },
+    {
+      "id": "EuronewsEnglish.fr",
+      "prefer": [
+        "cdn-euronews.akamaized.net"
+      ],
+      "name": "Euronews English",
+      "priority": 60
+    },
+    {
+      "id": "CGTN.cn",
+      "feeds": [
+        "SD"
+      ],
+      "prefer": [
+        "english-livebkali.cgtn.com"
+      ],
+      "name": "CGTN",
+      "priority": 60
+    },
+    {
+      "id": "ArirangTV.kr",
+      "feeds": [
+        "World"
+      ],
+      "prefer": [
+        "amdlive-ch01-ctnd-com.akamaized.net",
+        "amdlive-ch02-ctnd-com.akamaized.net"
+      ],
+      "name": "Arirang TV",
+      "priority": 60
+    },
+    {
+      "id": "NHKWorldJapan.jp",
+      "feed_languages": [
+        "eng"
+      ],
+      "prefer": [
+        "nhkworld.jp"
+      ],
+      "name": "NHK World-Japan",
+      "priority": 60
+    },
+    {
+      "id": "TRTWorld.tr",
+      "prefer": [
+        "trt.com.tr"
+      ],
+      "priority": 60
+    },
+    {
+      "id": "BloombergTV.us",
+      "priority": 60
+    },
+    {
+      "id": "ABCNewsLive.us",
+      "priority": 60
+    },
+    {
+      "id": "CBSNews247.us",
+      "priority": 60
+    },
+    {
+      "id": "WION.in",
+      "priority": 60
+    },
+    {
+      "id": "IndiaToday.in",
+      "priority": 60
+    },
+    {
+      "id": "NDTV24x7.in",
+      "priority": 60,
+      "prefer": [
+        "ndtv24x7elemarchana.akamaized.net"
+      ],
+      "avoid": [
+        "raw.githubusercontent.com"
+      ]
+    },
+    {
+      "id": "AlArabiyaEnglish.sa",
+      "priority": 60
+    },
+    {
+      "id": "AfricanewsEnglish.fr",
+      "priority": 60
+    },
+    {
+      "id": "CNAInternational.sg",
+      "priority": 60
+    },
+    {
+      "id": "AajTak.in",
+      "priority": 60
+    },
+    {
+      "id": "ABPNews.in",
+      "priority": 60
+    },
+    {
+      "id": "BloombergOriginals.us",
+      "categories": [
+        "Business",
+        "Documentary"
+      ],
+      "category": "Business",
+      "priority": 55
+    },
+    {
+      "id": "RedBullTV.at",
+      "priority": 58
+    },
+    {
+      "id": "RealMadridTV.es",
+      "prefer": [
+        "rmtv.akamaized.net"
+      ],
+      "priority": 58
+    },
+    {
+      "id": "FIFAPlus.uk",
+      "feed_languages": [
+        "eng"
+      ],
+      "prefer": [
+        "wurl.com"
+      ],
+      "name": "FIFA+",
+      "priority": 58
+    },
+    {
+      "id": "beINSPORTSXTRA.us",
+      "priority": 58
+    },
+    {
+      "id": "CBSSportsHQ.us",
+      "priority": 55
+    },
+    {
+      "id": "CBSSportsGolazoNetwork.us",
+      "priority": 55
+    },
+    {
+      "id": "FuboSportsNetwork.us",
+      "priority": 55
+    },
+    {
+      "id": "ACCDigitalNetwork.us",
+      "priority": 55
+    },
+    {
+      "id": "Sportitalia.it",
+      "priority": 55
+    },
+    {
+      "id": "CricketGold.au",
+      "priority": 55
+    },
+    {
+      "id": "VevoPop.us",
+      "priority": 54
+    },
+    {
+      "id": "Vevo80s.us",
+      "priority": 54
+    },
+    {
+      "id": "Vevo90s.us",
+      "priority": 54
+    },
+    {
+      "id": "VevoCountry.us",
+      "priority": 54
+    },
+    {
+      "id": "VevoLatino.us",
+      "priority": 54
+    },
+    {
+      "id": "QwestTV.fr",
+      "priority": 54
+    },
+    {
+      "id": "Now80s.uk",
+      "priority": 54
+    },
+    {
+      "id": "TraceUrban.fr",
+      "priority": 54
+    },
+    {
+      "id": "ClubbingTV.us",
+      "priority": 54
+    },
+    {
+      "id": "MovieSphere.us",
+      "priority": 54
+    },
+    {
+      "id": "FilmRiseClassicTV.us",
+      "categories": [
+        "Movies",
+        "Classic"
+      ],
+      "category": "Movies",
+      "priority": 54
+    },
+    {
+      "id": "FilmRiseForensicFiles.us",
+      "categories": [
+        "Documentary",
+        "Series"
+      ],
+      "category": "Documentary",
+      "priority": 54
+    },
+    {
+      "id": "24HourFreeMovies.us",
+      "priority": 54
+    },
+    {
+      "id": "CineRomantico.us",
+      "priority": 54
+    },
+    {
+      "id": "ElectricNow.us",
+      "priority": 54
+    },
+    {
+      "id": "DUST.us",
+      "priority": 54
+    },
+    {
+      "id": "AsianCrush.us",
+      "priority": 54
+    },
+    {
+      "id": "FilmRiseAnime.us",
+      "categories": [
+        "Animation",
+        "Movies"
+      ],
+      "category": "Animation",
+      "priority": 52
+    },
+    {
+      "id": "Cinevault80s.us",
+      "priority": 54
+    },
+    {
+      "id": "MrBeanAnimated.uk",
+      "categories": [
+        "Kids",
+        "Animation"
+      ],
+      "category": "Kids",
+      "priority": 52
+    },
+    {
+      "id": "MoonbugKids.uk",
+      "priority": 52
+    },
+    {
+      "id": "KartoonChannel.us",
+      "priority": 52
+    },
+    {
+      "id": "PBSRetro.us",
+      "priority": 52
+    },
+    {
+      "id": "BabySharkTV.us",
+      "priority": 52
+    },
+    {
+      "id": "Teletubbies.uk",
+      "priority": 52
+    },
+    {
+      "id": "Caillou.fr",
+      "priority": 52
+    },
+    {
+      "id": "ToonGoggles.us",
+      "priority": 52
+    },
+    {
+      "id": "TBN.us",
+      "priority": 52
+    },
+    {
+      "id": "3ABNEnglish.us",
+      "priority": 52
+    },
+    {
+      "id": "DaystarTV.us",
+      "priority": 52
+    },
+    {
+      "id": "Shalom.in",
+      "priority": 52
+    },
+    {
+      "id": "BBCEarth.uk",
+      "priority": 54
+    },
+    {
+      "id": "CGTNDocumentary.cn",
+      "feeds": [
+        "SD"
+      ],
+      "prefer": [
+        "cgtn.com"
+      ],
+      "priority": 54
+    },
+    {
+      "id": "LoveNature.ca",
+      "priority": 54
+    },
+    {
+      "id": "WildEarth.za",
+      "priority": 54
+    },
+    {
+      "id": "HistoryHit.uk",
+      "priority": 54
+    },
+    {
+      "id": "CuriosityNOW.de",
+      "priority": 54
+    },
+    {
+      "id": "StingrayNaturescape.ca",
+      "categories": [
+        "Documentary",
+        "Relax"
+      ],
+      "category": "Documentary",
+      "priority": 54
+    },
+    {
+      "id": "Travelxp.in",
+      "priority": 54
+    },
+    {
+      "id": "TheJamieOliverChannel.us",
+      "priority": 52
+    },
+    {
+      "id": "AntiquesRoadTrip.us",
+      "priority": 52
+    },
+    {
+      "id": "PBSTravel.us",
+      "priority": 52
+    },
+    {
+      "id": "FoodFood.in",
+      "priority": 52
+    },
+    {
+      "id": "NDTVGoodTimes.in",
+      "priority": 52
+    },
+    {
+      "id": "TheDesignNetwork.us",
+      "priority": 52
+    },
+    {
+      "id": "AccuWeatherNOW.us",
+      "priority": 52
+    },
+    {
+      "id": "FoxWeather.us",
+      "priority": 52
+    },
+    {
+      "id": "WeatherNation.us",
+      "priority": 52
+    },
+    {
+      "id": "FailArmy.us",
+      "priority": 52
+    },
+    {
+      "id": "PeopleAreAwesome.us",
+      "priority": 52
+    },
+    {
+      "id": "Buzzr.us",
+      "priority": 52
+    },
+    {
+      "id": "NBCComedyVault.us",
+      "priority": 52
+    },
+    {
+      "id": "SNLVault.us",
+      "priority": 52
+    },
+    {
+      "id": "JustforLaughsGags.us",
+      "priority": 52
+    },
+    {
+      "id": "DryBarComedyPlus.us",
+      "priority": 52
+    },
+    {
+      "id": "ThePetCollective.us",
+      "priority": 50
+    },
+    {
+      "id": "DDIndia.in",
+      "priority": 55
+    }
+  ]
+}

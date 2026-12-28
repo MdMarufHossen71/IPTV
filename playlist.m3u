@@ -1,255 +1,189 @@
 #EXTM3U x-tvg-url="https://MdMarufHossen71.github.io/IPTV/epg.xml"
-#EXTINF:-1 tvg-id="btv-national" tvg-name="BTV National" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/BTV_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",BTV National
+#EXTINF:-1 tvg-id="BTVNational.bd" tvg-name="BTV National" tvg-logo="https://i.imgur.com/5OE2FDt.png" tvg-country="BD" tvg-language="Bengali" group-title="General",BTV National
 https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8
-#EXTINF:-1 tvg-id="btv-world" tvg-name="BTV World" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/BTV_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",BTV World
+#EXTINF:-1 tvg-id="BTVWorld.bd" tvg-name="BTV World" tvg-logo="https://i.imgur.com/sSnrg7o.png" tvg-country="BD" tvg-language="Bengali" group-title="General",BTV World
 https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8
-#EXTINF:-1 tvg-id="btv-chattogram" tvg-name="BTV Chattogram" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/BTV_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",BTV Chattogram
-https://bozztv.com/rongo/rongo-BTVChattagram/index.m3u8
-#EXTINF:-1 tvg-id="channel-i" tvg-name="Channel i" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2f/Channel-i.svg" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Channel i
-https://bozztv.com/rongo/rongo-ChannelI/index.m3u8
-#EXTINF:-1 tvg-id="ntv-bd" tvg-name="NTV Bangladesh" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b8/NTV_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",NTV Bangladesh
-https://bozztv.com/rongo/rongo-NTV/index.m3u8
-#EXTINF:-1 tvg-id="rtv-bd" tvg-name="RTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9f/Rtv_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",RTV
-https://bozztv.com/rongo/rongo-RTV/index.m3u8
-#EXTINF:-1 tvg-id="desh-tv" tvg-name="Desh TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/53/Desh_TV_Logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Desh TV
-https://bozztv.com/rongo/rongo-DeshTV/index.m3u8
-#EXTINF:-1 tvg-id="boishakhi-tv" tvg-name="Boishakhi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/01/Boishakhi_Television_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Boishakhi TV
+#EXTINF:-1 tvg-id="BoishakhiTV.bd" tvg-name="Boishakhi TV" tvg-logo="https://i.imgur.com/gxL05Y4.png" tvg-country="BD" tvg-language="Bengali" group-title="Entertainment",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-#EXTINF:-1 tvg-id="independent-tv" tvg-name="Independent TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1e/Independent_Television_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Independent TV
-https://bozztv.com/rongo/rongo-IndependentTV/index.m3u8
-#EXTINF:-1 tvg-id="somoy-tv" tvg-name="Somoy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Somoy_TV_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Somoy TV
-https://bozztv.com/rongo/rongo-somoy/index.m3u8
-#EXTINF:-1 tvg-id="jamuna-tv" tvg-name="Jamuna TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/01/Jamuna_Television_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Jamuna TV
-https://bozztv.com/rongo/rongo-JamunaTelevision/index.m3u8
-#EXTINF:-1 tvg-id="atn-bangla" tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/ATN_Bangla_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",ATN Bangla
-https://tvsen7.aynaott.com/atnbangla/index.m3u8
-#EXTINF:-1 tvg-id="atn-news" tvg-name="ATN News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5e/ATN_News_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",ATN News
-https://bozztv.com/rongo/rongo-ATNNews/index.m3u8
-#EXTINF:-1 tvg-id="atn-music" tvg-name="ATN Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/ATN_Bangla_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",ATN Music
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ekattor-tv" tvg-name="Ekattor TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Ekattor_TV_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Ekattor TV
-https://tvsen7.aynaott.com/ekattor/index.m3u8
-#EXTINF:-1 tvg-id="news24-bd" tvg-name="News24 Bangladesh" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/News24_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",News24 Bangladesh
-https://bozztv.com/rongo/rongo-News24HD/index.m3u8
-#EXTINF:-1 tvg-id="maasranga-tv" tvg-name="Maasranga TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/Maasranga_Television_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Maasranga TV
-https://tvsen7.aynaott.com/maasranga/index.m3u8
-#EXTINF:-1 tvg-id="gazi-tv" tvg-name="Gazi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8a/GTV_%28Bangladesh%29_logo.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Gazi TV
-http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
-#EXTINF:-1 tvg-id="channel-24" tvg-name="Channel 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/Channel24_Bangladesh.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Channel 24
-https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8
-#EXTINF:-1 tvg-id="dbc-news" tvg-name="DBC News" tvg-logo="https://i.imgur.com/OmLlQCA.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",DBC News
-http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
-#EXTINF:-1 tvg-id="sangsad-tv" tvg-name="Sangsad TV" tvg-logo="https://i.imgur.com/4ZCqimK.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Sangsad TV
-https://bozztv.com/rongo/rongo-SangsadTV/index.m3u8
-#EXTINF:-1 tvg-id="ekushey-tv" tvg-name="Ekushey TV" tvg-logo="https://i.imgur.com/6Kphygt.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Ekushey TV
-https://ekusheyserver.com/etvlivesn.m3u8
-#EXTINF:-1 tvg-id="ekhon-tv" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tKq7pJc.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Ekhon TV
+#EXTINF:-1 tvg-id="DurontoTV.bd" tvg-name="Duronto TV" tvg-logo="https://i.imgur.com/gXsddRK.png" tvg-country="BD" tvg-language="Bengali" group-title="Kids",Duronto TV
+https://box.bbaria.net/DurontoTV/index.m3u8
+#EXTINF:-1 tvg-id="EkhonTV.bd" tvg-name="Ekhon TV" tvg-logo="https://i.imgur.com/tRrDh6z.png" tvg-country="BD" tvg-language="Bengali" group-title="News",Ekhon TV
 https://tplay.live/out/bangladesh/ekhontv.index.m3u8
-#EXTINF:-1 tvg-id="mohona-tv" tvg-name="Mohona TV" tvg-logo="https://i.imgur.com/mOj3dj4.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Mohona TV
-https://bozztv.com/rongo/rongo-MohonaTV/index.m3u8
-#EXTINF:-1 tvg-id="deshi-tv" tvg-name="Deshi TV" tvg-logo="https://i.imgur.com/G4xKjCl.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Deshi TV
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="tsports-bd" tvg-name="T Sports" tvg-logo="https://i.imgur.com/lHmX6cW.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",T Sports
-https://tvsen7.aynaott.com/tsportshd/index.m3u8
-#EXTINF:-1 tvg-id="ananda-tv-bd" tvg-name="Ananda TV" tvg-logo="https://i.imgur.com/Xk3opGZ.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Ananda TV
-https://bozztv.com/rongo/rongo-AnandaTV/index.m3u8
-#EXTINF:-1 tvg-id="green-tv-bd" tvg-name="Green TV" tvg-logo="https://i.imgur.com/3jJY8lG.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Green TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="vokta-tv" tvg-name="Vokta TV" tvg-logo="https://i.imgur.com/UJ2JePL.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Vokta TV
+#EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" tvg-logo="https://i.imgur.com/lRpkGHj.png" tvg-country="BD" tvg-language="Bengali" group-title="News",Ekushey TV
+https://ekusheyserver.com/etvlivesn.m3u8
+#EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-name="Madani Channel Bangla" tvg-logo="https://i.imgur.com/vIJTVia.png" tvg-country="BD" tvg-language="Bengali" group-title="Religious",Madani Channel Bangla
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
+#EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg" tvg-country="BD" tvg-language="Bengali" group-title="News",Rajdhani TV
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 tvg-id="VoktaTV.bd" tvg-name="Vokta TV" tvg-logo="https://i.imgur.com/szAGBCU.png" tvg-country="BD" tvg-language="Bengali" group-title="General",Vokta TV
 https://vokta.raytahost.com/live/voktatv/index.m3u8
-#EXTINF:-1 tvg-id="movie-bangla" tvg-name="Movie Bangla" tvg-logo="https://i.imgur.com/zNqnvQm.png" tvg-country="BD" tvg-language="Bengali" group-title="Bangladeshi",Movie Bangla
-http://alvetv.com/moviebanglatv/8080/index.m3u8
-#EXTINF:-1 tvg-id="cnn-int" tvg-name="CNN International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg" tvg-country="US" tvg-language="English" group-title="News",CNN International
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00405-livenow-cnn-fast-hls-ono/playlist.m3u8
-#EXTINF:-1 tvg-id="bbc-world" tvg-name="BBC World News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/BBC_World_News_2019.svg" tvg-country="GB" tvg-language="English" group-title="News",BBC World News
-https://amg01334-televisa-bbcnews-samsung-ca.amagi.tv/playlist/amg01334-televisa-bbcnews-samsung-ca/playlist.m3u8
-#EXTINF:-1 tvg-id="aljazeera-eng" tvg-name="Al Jazeera English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f2/Aljazeera_eng.svg" tvg-country="QA" tvg-language="English" group-title="News",Al Jazeera English
-https://live-hls-web-aje.getaj.net/AJE/01.m3u8
-#EXTINF:-1 tvg-id="dw-english" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Deutsche_Welle_Logo.svg" tvg-country="DE" tvg-language="English" group-title="News",DW English
-https://dwamdstream103.akamaized.net/hls/live/2015525/dwstream103/index.m3u8
-#EXTINF:-1 tvg-id="france24-eng" tvg-name="France 24 English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/France24.png" tvg-country="FR" tvg-language="English" group-title="News",France 24 English
-https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
-#EXTINF:-1 tvg-id="euronews" tvg-name="Euronews English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/Euronews_2022.svg" tvg-country="EU" tvg-language="English" group-title="News",Euronews English
-https://euronews-euronews-world-1-nl.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="rt-news" tvg-name="RT News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg" tvg-country="RU" tvg-language="English" group-title="News",RT News
-https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-id="nasa-tv" tvg-name="NASA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" tvg-country="US" tvg-language="English" group-title="News",NASA TV
-https://ntv1-androidtv.akamaized.net/playlist.m3u8
-#EXTINF:-1 tvg-id="bloomberg-tv" tvg-name="Bloomberg TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/Bloomberg_Television_logo.svg" tvg-country="US" tvg-language="English" group-title="News",Bloomberg TV
-https://bloomberg-bloomberg-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/CGTN.svg" tvg-country="CN" tvg-language="English" group-title="News",CGTN
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
-#EXTINF:-1 tvg-id="trt-world" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/43/TRT_World_logo.svg" tvg-country="TR" tvg-language="English" group-title="News",TRT World
-https://tv-trtworld.live.trt.com.tr/master_1080.m3u8
-#EXTINF:-1 tvg-id="voa-english" tvg-name="VOA News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/02/VOA_Logo_%28Voice_of_America%29.svg" tvg-country="US" tvg-language="English" group-title="News",VOA News
-https://voa-ingest.akamaized.net/hls/live/2101777/tvmc/master.m3u8
-#EXTINF:-1 tvg-id="nhk-world" tvg-name="NHK World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/17/NHK_World_logo.svg" tvg-country="JP" tvg-language="English" group-title="News",NHK World
-https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index_3M.m3u8
-#EXTINF:-1 tvg-id="arirang-tv" tvg-name="Arirang TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/Arirang_logo.svg" tvg-country="KR" tvg-language="English" group-title="News",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/livestream1/playlist.m3u8
-#EXTINF:-1 tvg-id="abc-news-live" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/ABC_News.svg" tvg-country="US" tvg-language="English" group-title="News",ABC News Live
-https://abcnews-streams.akamaized.net/hls/live/2023560/abc-news-live/index.m3u8
-#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c4/Sky_News_2020.svg" tvg-country="AU" tvg-language="English" group-title="News",Sky News
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-id="redbull-tv" tvg-name="Red Bull TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/Red_Bull_TV_logo.svg" tvg-country="AT" tvg-language="English" group-title="Sports",Red Bull TV
-https://redbulltv-redbull-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="real-madrid-tv" tvg-name="Real Madrid TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" tvg-country="ES" tvg-language="Spanish" group-title="Sports",Real Madrid TV
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
-#EXTINF:-1 tvg-id="caze-tv" tvg-name="Caze TV" tvg-logo="https://i.imgur.com/MBNjpgf.png" tvg-country="BR" tvg-language="Portuguese" group-title="Sports",Caze TV
-https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/Caze_TV.m3u8
-#EXTINF:-1 tvg-id="bein-esp" tvg-name="beIN Sports Xtra" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Bein_Sports_logo_2013.svg" tvg-country="US" tvg-language="English" group-title="Sports",beIN Sports Xtra
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 tvg-id="mtr-sports" tvg-name="MTR Sports 1" tvg-logo="https://i.imgur.com/KHk5E1M.png" tvg-country="US" tvg-language="English" group-title="Sports",MTR Sports 1
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-distrotv/playlist.m3u8
-#EXTINF:-1 tvg-id="eurosport" tvg-name="Eurosport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Eurosport_1_logo.svg" tvg-country="FR" tvg-language="English" group-title="Sports",Eurosport
-https://fl5.moveonjoy.com/Eurosport_1/index.m3u8
-#EXTINF:-1 tvg-id="telemundo" tvg-name="Telemundo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/Telemundo_2018.svg" tvg-country="US" tvg-language="Spanish" group-title="Sports",Telemundo
-https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
-#EXTINF:-1 tvg-id="sportitalia" tvg-name="Sport Italia" tvg-logo="https://i.imgur.com/9Jm0kC2.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sport Italia
-https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/amRdirect/ads_pod_type=playerpage_midroll&ads_env=prod&ads_ppid=&ads_rtvid=271861&ads_streaming_id=4f185419-74f6-4564-8ea9-4cdc60746e2f&ads_amagi_channel=781&ads_device_type=web&ads_device_model=&ads_device_year=&ads_player_width=&ads_rtv_content_language=ita&ads_market=it&ads_rtv_content_id=3741&ads_device_make=&ads_user_type=visitor&ads_content_classification=6&ads_gdpr_consent=&ads_device_lmt=1&ads_player_height=&uid=1gnmqg5gu-qsvc-bfo-gaq3-3dgjgexshpe/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/1920x1080_4540800/chunklist.m3u8
-#EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Trace_Urban_logo.svg" tvg-country="FR" tvg-language="English" group-title="Music",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="clubbing-tv" tvg-name="Clubbing TV" tvg-logo="https://i.imgur.com/w71ndqv.png" tvg-country="FR" tvg-language="English" group-title="Music",Clubbing TV
-https://clubbingtv-samsung-ca.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="vevo-pop" tvg-name="Vevo Pop" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/Vevo_logo.svg" tvg-country="US" tvg-language="English" group-title="Music",Vevo Pop
-https://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch1/06/prog_index.m3u8
-#EXTINF:-1 tvg-id="vevo-latino" tvg-name="Vevo Latino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/77/Vevo_logo.svg" tvg-country="US" tvg-language="Spanish" group-title="Music",Vevo Latino
-https://vevoplaylist-live.hls.adaptive.level3.net/vevo/ch2/06/prog_index.m3u8
-#EXTINF:-1 tvg-id="qwest-jazz" tvg-name="Qwest TV Jazz" tvg-logo="https://i.imgur.com/Bu79n3D.png" tvg-country="US" tvg-language="English" group-title="Music",Qwest TV Jazz
-https://qwestjazz-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="trace-hip-hop" tvg-name="Trace Hip Hop" tvg-logo="https://i.imgur.com/ioJMvCQ.png" tvg-country="FR" tvg-language="English" group-title="Music",Trace Hip Hop
-https://lightning-tracehiphoprap-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="duck-tv" tvg-name="Duck TV" tvg-logo="https://i.imgur.com/0H3T7jg.png" tvg-country="SK" tvg-language="English" group-title="Kids",Duck TV
-https://58c7c3f6f194f.streamlock.net/ducktv/ducktv/playlist.m3u8
-#EXTINF:-1 tvg-id="toon-goggles" tvg-name="Toon Goggles" tvg-logo="https://i.imgur.com/6gVsN2V.png" tvg-country="US" tvg-language="English" group-title="Kids",Toon Goggles
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=581
-#EXTINF:-1 tvg-id="smile-of-child" tvg-name="Smile of a Child" tvg-logo="https://i.imgur.com/P9urKFe.png" tvg-country="US" tvg-language="English" group-title="Kids",Smile of a Child
-https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1479228/playlist.m3u8
-#EXTINF:-1 tvg-id="cartoon-network-bd" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg" tvg-country="US" tvg-language="English" group-title="Kids",Cartoon Network
-http://198.195.239.50:8095/CartoonNetwork/index.m3u8
-#EXTINF:-1 tvg-id="discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/57/Discovery_Kids_Logo.svg" tvg-country="US" tvg-language="English" group-title="Kids",Discovery Kids
-http://198.195.239.50:8095/DiscoveryKids/index.m3u8
-#EXTINF:-1 tvg-id="tbn" tvg-name="TBN" tvg-logo="https://i.imgur.com/lw1eR2O.png" tvg-country="US" tvg-language="English" group-title="Religious",TBN
-https://tbn-live-us.simplestreamcdn.com/live3/tbn/playlist.m3u8
-#EXTINF:-1 tvg-id="3abn" tvg-name="3ABN" tvg-logo="https://i.imgur.com/m4gCP0f.png" tvg-country="US" tvg-language="English" group-title="Religious",3ABN
-https://3abn-live.akamaized.net/hls/live/2010543/3abn1/master.m3u8
-#EXTINF:-1 tvg-id="hope-channel" tvg-name="Hope Channel" tvg-logo="https://i.imgur.com/7Wk5Iry.png" tvg-country="US" tvg-language="English" group-title="Religious",Hope Channel
-https://content.uplynk.com/channel/4d5db8f5095943e3b8f1f6f5f5699b6f.m3u8
-#EXTINF:-1 tvg-id="shalom-tv" tvg-name="Shalom TV" tvg-logo="https://i.imgur.com/v10v9k8.png" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Shalom TV
-https://stream.shalomtv.tv/shalomtv/playlist.m3u8
-#EXTINF:-1 tvg-id="buddhist-tv-bd" tvg-name="Buddhist TV" tvg-logo="https://i.imgur.com/Ke2Qh6W.png" tvg-country="BD" tvg-language="Bengali" group-title="Religious",Buddhist TV
-https://tvsen7.aynaott.com/buddhisttv/index.m3u8
-#EXTINF:-1 tvg-id="islamic-tv-bd" tvg-name="Islamic TV Bangladesh" tvg-logo="https://i.imgur.com/B2dE8uS.png" tvg-country="BD" tvg-language="Bengali" group-title="Religious",Islamic TV Bangladesh
-https://tvsen7.aynaott.com/islamictv/index.m3u8
-#EXTINF:-1 tvg-id="discovery" tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Discovery_Channel_Logo.svg" tvg-country="US" tvg-language="English" group-title="Documentary",Discovery Channel
-http://198.195.239.50:8095/Discovery/index.m3u8
-#EXTINF:-1 tvg-id="nat-geo" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/National_Geographic_Channel_new_logo.svg" tvg-country="US" tvg-language="English" group-title="Documentary",National Geographic
-http://198.195.239.50:8095/NationalGeographic/index.m3u8
-#EXTINF:-1 tvg-id="naturescape" tvg-name="Naturescape TV" tvg-logo="https://i.imgur.com/oIx1mQp.png" tvg-country="US" tvg-language="English" group-title="Documentary",Naturescape TV
-https://naturescape-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="travelxp" tvg-name="Travelxp" tvg-logo="https://i.imgur.com/Sq4bR3C.png" tvg-country="IN" tvg-language="English" group-title="Documentary",Travelxp
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten-action" tvg-name="Rakuten Action Movies" tvg-logo="https://i.imgur.com/KHk5E1M.png" tvg-country="ES" tvg-language="English" group-title="Movies",Rakuten Action Movies
-https://rakuten-actionmovies-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="rakuten-comedy" tvg-name="Rakuten Comedy Movies" tvg-logo="https://i.imgur.com/fn2Y0dL.png" tvg-country="ES" tvg-language="English" group-title="Movies",Rakuten Comedy Movies
-https://rakuten-comedymovies-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="movie-sphere" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/xRQUS4T.png" tvg-country="GB" tvg-language="English" group-title="Movies",MovieSphere
-https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="filmrise-classic" tvg-name="FilmRise Classic TV" tvg-logo="https://i.imgur.com/FaLqorQ.png" tvg-country="US" tvg-language="English" group-title="Movies",FilmRise Classic TV
-https://apollo.production-public.tubi.io/live/ac-filmrise-classic-tv.m3u8
-#EXTINF:-1 tvg-id="star-movies" tvg-name="Star Movies" tvg-logo="https://i.imgur.com/TMXhO4N.png" tvg-country="IN" tvg-language="English" group-title="Movies",Star Movies
-http://198.195.239.50:8095/StarMovies/index.m3u8
-#EXTINF:-1 tvg-id="sony-max" tvg-name="Sony MAX" tvg-logo="https://i.imgur.com/XZeVLBX.png" tvg-country="IN" tvg-language="Hindi" group-title="Movies",Sony MAX
-http://198.195.239.50:8095/SonyMAX/index.m3u8
-#EXTINF:-1 tvg-id="rakuten-drama" tvg-name="Rakuten Drama Series" tvg-logo="https://i.imgur.com/uy9Gx4W.png" tvg-country="ES" tvg-language="English" group-title="Entertainment",Rakuten Drama Series
-https://rakuten-tvshows-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="failarmy" tvg-name="FailArmy" tvg-logo="https://i.imgur.com/8L4OPmN.png" tvg-country="US" tvg-language="English" group-title="Entertainment",FailArmy
-https://jukinmedia-failarmy-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="people-are-awesome" tvg-name="People Are Awesome" tvg-logo="https://i.imgur.com/U9Q3YF1.png" tvg-country="US" tvg-language="English" group-title="Entertainment",People Are Awesome
-https://jukinmedia-peopleareawesome-2-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="star-plus" tvg-name="Star Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Star_Plus_2020_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Star Plus
-http://198.195.239.50:8095/StarPlus/index.m3u8
-#EXTINF:-1 tvg-id="zee-tv" tvg-name="Zee TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Zee_TV_2017.svg" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Zee TV
-http://198.195.239.50:8095/ZeeTV/index.m3u8
-#EXTINF:-1 tvg-id="sony-tv" tvg-name="Sony TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Sony_Entertainment_Television_logo.svg" tvg-country="IN" tvg-language="Hindi" group-title="Entertainment",Sony TV
-http://198.195.239.50:8095/SonyTv/index.m3u8
-#EXTINF:-1 tvg-id="atn-music-360p" tvg-name="ATN Music (360p)" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",ATN Music (360p)
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="news-24" tvg-name="News 24 (1080p)" tvg-logo="" tvg-country="" tvg-language="" group-title="News",News 24 (1080p)
-https://bozztv.com/rongo/rongo-News24HD/index.m3u8
-#EXTINF:-1 tvg-id="somoy-news-tv" tvg-name="Somoy News TV (1080p)" tvg-logo="" tvg-country="" tvg-language="" group-title="News",Somoy News TV (1080p)
-https://bozztv.com/rongo/rongo-somoy/index.m3u8
-#EXTINF:-1 tvg-id="btv-ctg" tvg-name="BTV CTG" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",BTV CTG
-https://tvsen6.aynaott.com/btvctg/index.m3u8?e=1779283747&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=9bca925fbdfe526b29d41ab7802348ec
-#EXTINF:-1 tvg-id="ntv" tvg-name="NTV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",NTV
-https://tvsen5.aynaott.com/ntvbd/index.m3u8?e=1779283750&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=dac30ebda5dba60e895e85ddee645992
-#EXTINF:-1 tvg-id="bangla-vision" tvg-name="Bangla Vision" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Bangla Vision
-https://tvsen5.aynaott.com/banglavision/index.m3u8?e=1779283750&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=c6bb7760d6eb9b999205a81ca4f4f51c
-#EXTINF:-1 tvg-id="etv" tvg-name="ETV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",ETV
-https://tvsen6.aynaott.com/etv/index.m3u8?e=1779283752&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=2c4b5c7a7044076e38b667d37971baec
-#EXTINF:-1 tvg-id="deepto-tv" tvg-name="Deepto TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Deepto TV
-https://tvsen5.aynaott.com/DeeptoTVHD/index.m3u8?e=1779283753&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=12455a1472f0cbf29e22967cc44a49c0
-#EXTINF:-1 tvg-id="channel-9" tvg-name="Channel 9" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Channel 9
-https://tvsen6.aynaott.com/channel9/index.m3u8?e=1779283756&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=6d1662351f39dd5277df069a01f46fee
-#EXTINF:-1 tvg-id="asian-tv" tvg-name="Asian TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Asian TV
-https://tvsen6.aynaott.com/asiantv/index.m3u8?e=1779283756&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=46e2c2d74460202bdd6638ed54273e2a
-#EXTINF:-1 tvg-id="sa-tv" tvg-name="SA TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",SA TV
-https://tvsen6.aynaott.com/satv/index.m3u8?e=1779283757&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=336f19de5e4aacae753d7524d86d1a89
-#EXTINF:-1 tvg-id="duronto-tv" tvg-name="Duronto TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Duronto TV
-https://tvsen6.aynaott.com/durontotv-live/index.m3u8?e=1779283757&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=3da514e08a15c80daed60a18b3f423fa
-#EXTINF:-1 tvg-id="bangla-tv" tvg-name="Bangla TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Bangla TV
-https://tvsen6.aynaott.com/banglatv/index.m3u8?e=1779283758&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=f3e9e2737e35147900c0f4add619ead6
-#EXTINF:-1 tvg-id="my-tv" tvg-name="My TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",My TV
-https://tvsen6.aynaott.com/mytv/index.m3u8?e=1779283760&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=0a2ae0189a44e789d3fecffe5a474ec3
-#EXTINF:-1 tvg-id="global-tv" tvg-name="Global TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Global TV
-https://tvsen6.aynaott.com/globaltvhd/index.m3u8?e=1779283760&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=9877fe1456ffd7b4e155ff0dc042c176
-#EXTINF:-1 tvg-id="bijoy-tv" tvg-name="Bijoy TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Bijoy TV
-https://tvsen6.aynaott.com/bijoytv/index.m3u8?e=1779283761&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=5c8b85f4f92c654640f3abdc1ac061c6
-#EXTINF:-1 tvg-id="nexus-tv" tvg-name="NEXUS TV" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",NEXUS TV
-https://tvsen6.aynaott.com/nexustv/index.m3u8?e=1779283761&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=bbcba35ac711c3545a56b3580503ee00
-#EXTINF:-1 tvg-id="abc-7-bay" tvg-name="ABC 7 Bay" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",ABC 7 Bay
-https://content.uplynk.com/channel/ext/4413701bf5a1488db55b767f8ae9d4fa/kgo_24x7_news.m3u8
-#EXTINF:-1 tvg-id="abc-news" tvg-name="ABC News" tvg-logo="" tvg-country="" tvg-language="" group-title="News",ABC News
-https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1779283763&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=6768af084e787f0340bb860898c7323b
-#EXTINF:-1 tvg-id="bek-tv-news" tvg-name="BEK TV News" tvg-logo="" tvg-country="" tvg-language="" group-title="News",BEK TV News
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="news-24-bd" tvg-name="News 24 BD" tvg-logo="" tvg-country="" tvg-language="" group-title="News",News 24 BD
-https://tvsen6.aynaott.com/news24/index.m3u8?e=1779283769&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=a773d74ac7f54526f02c2840c88335fa
-#EXTINF:-1 tvg-id="cnn" tvg-name="CNN" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",CNN
-https://tvsen6.aynaott.com/cnn/index.m3u8?e=1779283771&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=c376091ef0bd820afc51b7df095890ad
-#EXTINF:-1 tvg-id="aljazeera" tvg-name="AlJazeera" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",AlJazeera
-https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="" tvg-country="" tvg-language="" group-title="News",DW News
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-id="wion" tvg-name="Wion" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Wion
+#EXTINF:-1 tvg-id="DeshiTV.ca" tvg-name="Deshi TV" tvg-logo="https://i.imgur.com/PzqzgMm.png" tvg-country="CA" tvg-language="Bengali" group-title="Entertainment",Deshi TV
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" tvg-logo="https://i.imgur.com/JYLmXy4.png" tvg-country="IN" tvg-language="Hindi" group-title="News",Aaj Tak
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-country="US" tvg-language="English" group-title="News",ABC News Live
+https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8
+#EXTINF:-1 tvg-id="ABPNews.in" tvg-name="ABP News" tvg-logo="https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Hindi" group-title="News",ABP News
+https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-name="Africanews English" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png" tvg-country="FR" tvg-language="English" group-title="News",Africanews English
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaEnglish.sa" tvg-name="Al Arabiya English" tvg-logo="https://english.alarabiya.net/.resources/aa-fe-templating/webresources/dist/assets/gfx/logo/en-night-logo.svg" tvg-country="SA" tvg-language="English" group-title="News",Al Arabiya English
+https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera English" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-country="QA" tvg-language="English" group-title="News",Al Jazeera English
+https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/Asu5pE9.png" tvg-country="KR" tvg-language="English" group-title="News",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" tvg-logo="https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540" tvg-country="UK" tvg-language="English" group-title="News",BBC News
+https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-country="US" tvg-language="English" group-title="Business",Bloomberg TV
+https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" tvg-country="US" tvg-language="English" group-title="News",CBS News 24/7
+https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png" tvg-country="CN" tvg-language="English" group-title="News",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="DW.de" tvg-name="DW English" tvg-logo="https://i.imgur.com/MNKkgfa.png" tvg-country="DE" tvg-language="English" group-title="News",DW English
+https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews English" tvg-logo="https://a.jsrdn.com/hls/22886/euronews/extras/1080_logo.png" tvg-country="FR" tvg-language="English" group-title="News",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24 English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/France_24_logo_%282013%29.svg" tvg-country="FR" tvg-language="English" group-title="News",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="India Today" tvg-logo="https://dtil.tmsimg.com/assets/s143197_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="News",India Today
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
+#EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="News",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/World_Channel_2023.svg" tvg-country="JP" tvg-language="Japanese" group-title="News",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" tvg-country="TR" tvg-language="English" group-title="News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION" tvg-logo="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="News",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 tvg-id="anb-news" tvg-name="ANB News" tvg-logo="" tvg-country="" tvg-language="" group-title="News",ANB News
-https://tvsen6.aynaott.com/ANB_News/index.m3u8?e=1779283775&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=0d5440e04712dc0b1241afdae93870af
-#EXTINF:-1 tvg-id="news-1-india" tvg-name="News 1 India" tvg-logo="" tvg-country="" tvg-language="" group-title="News",News 1 India
-https://tvsen6.aynaott.com/News1India/index.m3u8?e=1779283776&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=6d6db6b052c40b28cf578dbd6f3a8074
-#EXTINF:-1 tvg-id="sadhna-prime-news" tvg-name="Sadhna Prime News" tvg-logo="" tvg-country="" tvg-language="" group-title="News",Sadhna Prime News
-https://tvsen6.aynaott.com/SadhnaPrimeNews/index.m3u8?e=1779283776&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=b7c8bc4950351fd2e670989427bc7ecd
-#EXTINF:-1 tvg-id="tv9-bangla" tvg-name="TV9 Bangla" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",TV9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="hindi-khabar" tvg-name="Hindi Khabar" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Hindi Khabar
-https://tvsen7.aynaott.com/HindiKhabar/index.m3u8?e=1779283779&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=7b43f60b9dbb9fbf01ff5e9abeac579d
-#EXTINF:-1 tvg-id="news-nation" tvg-name="News Nation" tvg-logo="" tvg-country="" tvg-language="" group-title="News",News Nation
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
-#EXTINF:-1 tvg-id="india-today" tvg-name="India Today" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",India Today
-https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1 tvg-id="oan" tvg-name="OAN" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",OAN
-https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="iran-press" tvg-name="Iran Press" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Iran Press
-https://live.presstv.ir/hls/presstv_5_482/index.m3u8
-#EXTINF:-1 tvg-id="ptv-sports" tvg-name="PTV Sports" tvg-logo="" tvg-country="" tvg-language="" group-title="Sports",PTV Sports
-https://tvsen5.aynaott.com/PtvSports/index.m3u8?e=1779283784&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=db1789e36c278bf538489fac263e0ffb
-#EXTINF:-1 tvg-id="a-sports" tvg-name="A sports" tvg-logo="" tvg-country="" tvg-language="" group-title="Sports",A sports
-https://tvsen6.aynaott.com/asports/index.m3u8?e=1779283785&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=356b906bf972b824782bb58c1ce0bb22
-#EXTINF:-1 tvg-id="cricket-gold" tvg-name="Cricket Gold" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Cricket Gold
-https://tvsen6.aynaott.com/CricketGold/index.m3u8?e=1779283786&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=7c79e4f07ef8bf05e35ecffd9e056652
-#EXTINF:-1 tvg-id="golf-channel" tvg-name="Golf Channel" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Golf Channel
-https://tvsen6.aynaott.com/golfchannel/index.m3u8?e=1779283789&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=56943a1262fd47843d1dbaaaf88363bc
-#EXTINF:-1 tvg-id="bleav-football" tvg-name="Bleav Football" tvg-logo="" tvg-country="" tvg-language="" group-title="Entertainment",Bleav Football
-https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="fox-sports-2" tvg-name="Fox Sports 2" tvg-logo="" tvg-country="" tvg-language="" group-title="Sports",Fox Sports 2
-https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1779283790&u=78be6644-0a65-48ec-81a4-089ac65a2619&token=cbb7f40b4af7be51a91e0629a5ac7238
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" tvg-country="US" tvg-language="English" group-title="Sports",beIN SPORTS XTRA
+https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" tvg-country="UK" tvg-language="English" group-title="Sports",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es" tvg-name="Real Madrid TV" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-country="ES" tvg-language="Spanish" group-title="Sports",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" tvg-country="AT" tvg-language="English" group-title="Sports",Red Bull TV
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" tvg-logo="https://i.imgur.com/V6Kaqha.png" tvg-country="US" tvg-language="English" group-title="Sports",ACC Digital Network
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergOriginals.us" tvg-name="Bloomberg Originals" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" tvg-country="US" tvg-language="English" group-title="Business",Bloomberg Originals
+https://www.bloomberg.com/media-manifest/streams/originals-global.m3u8
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-name="CBS Sports Golazo Network" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoSVG_1731837367104.svg" tvg-country="US" tvg-language="English" group-title="Sports",CBS Sports Golazo Network
+https://proped3fhg87.airspace-cdn.cbsivideo.com/golazo-live-dai/master/golazo-live-dai.m3u8
+#EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-name="CBS Sports HQ" tvg-logo="https://i.imgur.com/q8BENJg.png" tvg-country="US" tvg-language="English" group-title="Sports",CBS Sports HQ
+https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-logo="https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png" tvg-country="AU" tvg-language="English" group-title="Sports",Cricket Gold
+https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="DDIndia.in" tvg-name="DD India" tvg-logo="https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="English" group-title="General",DD India
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
+#EXTINF:-1 tvg-id="FuboSportsNetwork.us" tvg-name="Fubo Sports Network" tvg-logo="https://i.imgur.com/qFNRJLb.png" tvg-country="US" tvg-language="English" group-title="Sports",Fubo Sports Network
+https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="Sportitalia.it" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-country="IT" tvg-language="Italian" group-title="Sports",Sportitalia
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
+#EXTINF:-1 tvg-id="24HourFreeMovies.us" tvg-name="24 Hour Free Movies" tvg-logo="https://i.imgur.com/iSVnzR1.png" tvg-country="US" tvg-language="English" group-title="Movies",24 Hour Free Movies
+https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
+#EXTINF:-1 tvg-id="AsianCrush.us" tvg-name="AsianCrush" tvg-logo="https://i.imgur.com/hW6z1RG.png" tvg-country="US" tvg-language="English" group-title="Entertainment",AsianCrush
+https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-country="UK" tvg-language="English" group-title="Documentary",BBC Earth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-country="CN" tvg-language="English" group-title="Documentary",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="CineRomantico.us" tvg-name="Cine Romantico" tvg-logo="https://i.imgur.com/FUrrDrb.png" tvg-country="US" tvg-language="English" group-title="Movies",Cine Romantico
+https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
+#EXTINF:-1 tvg-id="Cinevault80s.us" tvg-name="Cinevault 80s" tvg-logo="https://i.imgur.com/xaCyyDd.png" tvg-country="US" tvg-language="English" group-title="Movies",Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-name="Curiosity NOW" tvg-logo="https://i.imgur.com/gJ9eMaG.png" tvg-country="DE" tvg-language="English" group-title="Documentary",Curiosity NOW
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="DUST.us" tvg-name="DUST" tvg-logo="https://i.imgur.com/FxYhME9.png" tvg-country="US" tvg-language="English" group-title="Movies",DUST
+https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="ElectricNow.us" tvg-name="Electric Now" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png" tvg-country="US" tvg-language="English" group-title="Entertainment",Electric Now
+https://amg01705-amg01705c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmRiseClassicTV.us" tvg-name="FilmRise Classic TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/028c779c-2a24-4782-a9e4-f66614e170df/FilmRise_ClassicTV_1500x1000_Dark_Logo.png" tvg-country="US" tvg-language="English" group-title="Movies",FilmRise Classic TV
+https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
+#EXTINF:-1 tvg-id="FilmRiseForensicFiles.us" tvg-name="FilmRise Forensic Files" tvg-logo="https://i.imgur.com/8j2npVc.png" tvg-country="US" tvg-language="English" group-title="Documentary",FilmRise Forensic Files
+https://pb-x9qsxrudiq9d2.akamaized.net/webvtt/v1/18584c3f3a2a4df8/88886014/master.m3u8
+#EXTINF:-1 tvg-id="HistoryHit.uk" tvg-name="History Hit" tvg-logo="https://i.imgur.com/ulHoqlP.png" tvg-country="UK" tvg-language="English" group-title="Documentary",History Hit
+https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="English" group-title="Documentary",Love Nature
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="MovieSphere.us" tvg-name="MovieSphere" tvg-logo="https://i.imgur.com/0sfk3yp.png" tvg-country="US" tvg-language="English" group-title="Movies",MovieSphere
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" tvg-logo="https://i.imgur.com/YyPnMeB.png" tvg-country="UK" tvg-language="English" group-title="Music",Now 80s
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="QwestTV.fr" tvg-name="Qwest TV" tvg-logo="https://i.imgur.com/DjgNNHK.png" tvg-country="FR" tvg-language="English" group-title="Music",Qwest TV
+https://amg00447-qwesttv-qwestjazz-cineverse-ve12d.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-cineverse/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayNaturescape.ca" tvg-name="Stingray Naturescape" tvg-logo="https://i.imgur.com/882kd90.png" tvg-country="CA" tvg-language="English" group-title="Documentary",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" tvg-logo="https://i.imgur.com/DLIbUMx.png" tvg-country="FR" tvg-language="French" group-title="Music",Trace Urban
+https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in" tvg-name="Travelxp" tvg-logo="https://i.imgur.com/HUWEnc5.png" tvg-country="IN" tvg-language="English" group-title="Travel",Travelxp
+https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="Vevo80s.us" tvg-name="Vevo '80s" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg" tvg-country="US" tvg-language="English" group-title="Music",Vevo '80s
+https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
+#EXTINF:-1 tvg-id="Vevo90s.us" tvg-name="Vevo '90s" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg" tvg-country="US" tvg-language="English" group-title="Music",Vevo '90s
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+#EXTINF:-1 tvg-id="VevoCountry.us" tvg-name="Vevo Country" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" tvg-country="US" tvg-language="English" group-title="Music",Vevo Country
+https://pb-xrdbj9zdgm6ez.akamaized.net/Vevo_Country.m3u8
+#EXTINF:-1 tvg-id="VevoLatino.us" tvg-name="Vevo Latino" tvg-logo="https://i.imgur.com/D7SwmuB.png" tvg-country="US" tvg-language="English" group-title="Music",Vevo Latino
+https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" tvg-logo="https://i.imgur.com/dZHktKR.png" tvg-country="US" tvg-language="English" group-title="Music",Vevo Pop
+https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" tvg-logo="https://i.imgur.com/Vhv5gjN.png" tvg-country="ZA" tvg-language="English" group-title="Documentary",WildEarth
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
+#EXTINF:-1 tvg-id="AccuWeatherNOW.us" tvg-name="AccuWeather NOW" tvg-logo="https://i.imgur.com/M8wbVYK.png" tvg-country="US" tvg-language="English" group-title="Weather",AccuWeather NOW
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
+#EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" tvg-logo="https://i.imgur.com/kkm7VqV.png" tvg-country="US" tvg-language="English" group-title="Lifestyle",Antiques Road Trip
+https://d3v8uchko88gmi.cloudfront.net/PBSART_GB.m3u8
+#EXTINF:-1 tvg-id="BabySharkTV.us" tvg-name="Baby Shark TV" tvg-logo="https://i.imgur.com/SbBKr8L.png" tvg-country="US" tvg-language="English" group-title="Kids",Baby Shark TV
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/122019/buzzr-01.png?XpxREagj3UuXaSkmg8dIrgARuDpSggra&itok=lEDMDvuS" tvg-country="US" tvg-language="English" group-title="Entertainment",Buzzr
+https://buzzrota-ono.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Caillou.fr" tvg-name="Caillou" tvg-logo="https://i.imgur.com/RgKaoe4.png" tvg-country="FR" tvg-language="French" group-title="Kids",Caillou
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+#EXTINF:-1 tvg-id="DaystarTV.us" tvg-name="Daystar TV" tvg-logo="https://i.imgur.com/IjzCv8f.png" tvg-country="US" tvg-language="English" group-title="Religious",Daystar TV
+https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
+#EXTINF:-1 tvg-id="DryBarComedyPlus.us" tvg-name="Dry Bar Comedy+" tvg-logo="https://i.imgur.com/3N2C60N.png" tvg-country="US" tvg-language="English" group-title="Comedy",Dry Bar Comedy+
+https://drybar-drybarcomedy-1-nz.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FailArmy.us" tvg-name="FailArmy" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="English" group-title="Comedy",FailArmy
+https://failarmy-international-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmRiseAnime.us" tvg-name="FilmRise Anime" tvg-logo="https://i.imgur.com/3wqeGXM.png" tvg-country="US" tvg-language="English" group-title="Animation",FilmRise Anime
+https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" tvg-logo="https://i.imgur.com/J930pA1.png" tvg-country="IN" tvg-language="Hindi" group-title="Lifestyle",Food Food
+https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
+#EXTINF:-1 tvg-id="FoxWeather.us" tvg-name="Fox Weather" tvg-logo="https://lh3.googleusercontent.com/_MLPVWviF17NG-_Wrd0M-nCTeBMBmimUp21LMqSfayg0UGbxQw8NQtk2R8pI3FAVHwdAcs67_5_hXQ" tvg-country="US" tvg-language="English" group-title="Weather",Fox Weather
+https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="JustforLaughsGags.us" tvg-name="Just for Laughs Gags" tvg-logo="https://i.imgur.com/HjVEVMJ.png" tvg-country="US" tvg-language="English" group-title="Comedy",Just for Laughs Gags
+https://distributionsjustepourrire-justforlaughsgags-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KartoonChannel.us" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/1luzP3T.png" tvg-country="US" tvg-language="English" group-title="Kids",Kartoon Channel!
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-name="Moonbug Kids" tvg-logo="https://i.imgur.com/auecTS3.png" tvg-country="UK" tvg-language="English" group-title="Kids",Moonbug Kids
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MrBeanAnimated.uk" tvg-name="Mr Bean Animated" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="UK" tvg-language="English" group-title="Kids",Mr Bean Animated
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCComedyVault.us" tvg-name="NBC Comedy Vault" tvg-logo="https://i.imgur.com/nydZWwg.png" tvg-country="US" tvg-language="English" group-title="Comedy",NBC Comedy Vault
+https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="NDTVGoodTimes.in" tvg-name="NDTV Good Times" tvg-logo="https://i.imgur.com/7cruYvo.png" tvg-country="IN" tvg-language="English" group-title="Lifestyle",NDTV Good Times
+https://d2gvyg6lvauoko.cloudfront.net/230226/ndtvgoodtimes/chunks.m3u8
+#EXTINF:-1 tvg-id="PBSRetro.us" tvg-name="PBS Retro" tvg-logo="https://i.imgur.com/3iWzQqw.png" tvg-country="US" tvg-language="English" group-title="Kids",PBS Retro
+https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PBSTravel.us" tvg-name="PBS Travel" tvg-logo="https://i.imgur.com/A6GXhta.png" tvg-country="US" tvg-language="English" group-title="Lifestyle",PBS Travel
+https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+#EXTINF:-1 tvg-id="PeopleAreAwesome.us" tvg-name="People Are Awesome" tvg-logo="https://i.imgur.com/MsIx7Ax.png" tvg-country="US" tvg-language="English" group-title="Entertainment",People Are Awesome
+https://jukin-peopleareawesome-2-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Shalom.in" tvg-name="Shalom" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="Malayalam" group-title="Religious",Shalom
+https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="SNLVault.us" tvg-name="SNL Vault" tvg-logo="https://provider-static.plex.tv/epg/cms/production/712dae9e-9111-4bbc-8ea4-242e891ab5b3/snl-vault-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png" tvg-country="US" tvg-language="English" group-title="Comedy",SNL Vault
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_channelId=99993017
+#EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" tvg-logo="https://i.imgur.com/J9iWjWL.png" tvg-country="UK" tvg-language="English" group-title="Kids",Teletubbies
+https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="TheDesignNetwork.us" tvg-name="The Design Network" tvg-logo="https://i.imgur.com/J5YJ3r3.png" tvg-country="US" tvg-language="English" group-title="Lifestyle",The Design Network
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="TheJamieOliverChannel.us" tvg-name="The Jamie Oliver Channel" tvg-logo="https://i.imgur.com/4v93XUB.png" tvg-country="US" tvg-language="English" group-title="Lifestyle",The Jamie Oliver Channel
+https://jamieoliver-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles" tvg-logo="https://i.imgur.com/JMnxswq.png" tvg-country="US" tvg-language="English" group-title="Kids",ToonGoggles
+https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg.m3u8
+#EXTINF:-1 tvg-id="WeatherNation.us" tvg-name="WeatherNation" tvg-logo="https://i.imgur.com/XP817GN.png" tvg-country="US" tvg-language="English" group-title="Weather",WeatherNation
+https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-country="US" tvg-language="English" group-title="Family",The Pet Collective
+https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8

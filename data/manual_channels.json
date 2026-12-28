@@ -1,0 +1,48 @@
+[
+  {
+    "id": "btv-national",
+    "name": "BTV National",
+    "tvg_id": "BTVNational.bd",
+    "upstream_id": "BTVNational.bd",
+    "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/355ba051-9a60-48aa-adcf-5a6c64da8c5c/355ba051-9a60-48aa-adcf-5a6c64da8c5c_3_playlist.m3u8",
+    "fallback_urls": [],
+    "category": "General",
+    "categories": ["General", "News"],
+    "country": "BD",
+    "language": "Bengali",
+    "source_credit": "Curated by IPTV (official BTV stream)",
+    "source_url": "https://www.btvlive.gov.bd/",
+    "provenance": [
+      {
+        "source": "manual",
+        "source_credit": "Curated by IPTV (official BTV stream)",
+        "source_url": "https://www.btvlive.gov.bd/",
+        "role": "curated",
+        "original_name": "BTV National"
+      }
+    ]
+  },
+  {
+    "id": "btv-world",
+    "name": "BTV World",
+    "tvg_id": "BTVWorld.bd",
+    "upstream_id": "BTVWorld.bd",
+    "url": "https://www.btvlive.gov.bd/streams/ef8b8bbc-98b7-4ba7-a49d-a0adaf259d35/ES/d96eb7f4-83c2-4472-9597-3568390a8ebf/d96eb7f4-83c2-4472-9597-3568390a8ebf_3_playlist.m3u8",
+    "fallback_urls": [],
+    "category": "General",
+    "categories": ["General"],
+    "country": "BD",
+    "language": "Bengali",
+    "source_credit": "Curated by IPTV (official BTV stream)",
+    "source_url": "https://www.btvlive.gov.bd/",
+    "provenance": [
+      {
+        "source": "manual",
+        "source_credit": "Curated by IPTV (official BTV stream)",
+        "source_url": "https://www.btvlive.gov.bd/",
+        "role": "curated",
+        "original_name": "BTV World"
+      }
+    ]
+  }
+]

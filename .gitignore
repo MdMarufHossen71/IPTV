@@ -3,3 +3,8 @@ node_modules/
 *.log
 .env
 Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+_site/

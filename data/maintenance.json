@@ -1,0 +1,10 @@
+{
+  "description": "Tunables for automated synchronization, stream health and channel availability. Used by scripts/build_data.py, scripts/check_streams.py and scripts/streams.py.",
+  "offline_failure_threshold": 3,
+  "health_freshness_hours": 72,
+  "max_streams_per_channel": 12,
+  "stream_retention_days": 30,
+  "health_concurrency": 12,
+  "health_timeout_seconds": 10,
+  "health_max_redirects": 5
+}

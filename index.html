@@ -4,74 +4,146 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IPTV — Free Live TV Channels</title>
-  <meta name="description" content="Watch 90+ free live TV channels in your browser. BD channels, news, sports, movies. No app, no registration." />
-  <meta name="keywords" content="IPTV, live tv, free tv, bangladesh tv, m3u, m3u8, HLS stream, online tv" />
+  <meta name="description" content="Watch free live TV channels in your browser: Bangladeshi channels, world news, sports, movies, music and kids. No app, no registration. Data is refreshed automatically every day." />
+  <meta name="keywords" content="IPTV, live tv, free tv, bangladesh tv, m3u, m3u8, HLS stream, online tv, EPG" />
   <meta property="og:title" content="IPTV — Free Live TV Channels" />
-  <meta property="og:description" content="Stream free live channels instantly — Bangladeshi, News, Sports, Movies & more." />
+  <meta property="og:description" content="Stream free live channels instantly — Bangladeshi, News, Sports, Movies &amp; more." />
   <meta property="og:image" content="https://MdMarufHossen71.github.io/IPTV/assets/icons/og-image.png" />
   <meta property="og:url" content="https://MdMarufHossen71.github.io/IPTV/" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="IPTV — Free Live TV Channels" />
-  <meta name="twitter:description" content="90+ verified live channels — BD, News, Sports, Movies and more." />
+  <meta name="twitter:description" content="Free live channels — BD, News, Sports, Movies and more, refreshed automatically." />
+  <meta name="theme-color" content="#0d0d0d" />
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
   <link rel="alternate icon" href="assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/manifest.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
   <header class="topbar">
     <div class="brand">
-      <div class="brand-logo">📺</div>
+      <div class="brand-logo" aria-hidden="true">📺</div>
       <div class="brand-text">
         <span class="brand-name">IPTV</span>
         <span class="brand-sub">Free Live TV</span>
       </div>
     </div>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#live">Live TV</a>
+      <a href="#countries">Countries</a>
+      <a href="#categories">Categories</a>
+      <a href="#guide">TV Guide</a>
+      <a href="#favorites" data-nav-filter="favorites">Favorites</a>
+      <a href="#playlists">Playlist Manager</a>
+      <a href="#recent">Recently Watched</a>
+      <a href="#about">About</a>
+    </nav>
     <div class="topbar-actions">
-      <a class="btn-m3u" href="playlist.m3u" download title="Download M3U playlist for VLC/IPTV apps">⬇ M3U</a>
+      <button id="installBtn" class="btn-install" type="button" hidden>Install app</button>
+      <a class="btn-m3u" href="playlist.m3u" download title="Download the standard M3U playlist (one preferred stream per channel) for VLC/IPTV apps">⬇ M3U</a>
+      <a class="btn-m3u btn-m3u-alt" href="playlist-all.m3u" download title="Download the all-streams M3U playlist (every eligible stream variant)">⬇ All streams</a>
     </div>
   </header>
 
-  <nav class="search-bar-wrap">
-    <div class="search-inner">
-      <input id="searchInput" type="search" placeholder="Search channels…" autocomplete="off" aria-label="Search channels" />
+  <section id="home" class="hero">
+    <h1>Free live TV, refreshed automatically</h1>
+    <p class="hero-sub">Bangladeshi priority channels plus world news, sports, movies, music and kids — collected from public sources, checked by an automated monitor, and published daily. No registration.</p>
+    <div class="hero-stats" id="heroStats" aria-live="polite">
+      <span class="stat-chip">Loading catalog…</span>
+    </div>
+    <p class="hero-note">Every channel carries all of its eligible stream links. If one link fails, the player automatically tries the next source.</p>
+  </section>
+
+  <section id="live" class="container section-block">
+    <div class="section-head">
+      <h2>Live TV</h2>
+      <span id="resultCount" class="muted-text">Loading…</span>
+    </div>
+
+    <div class="filters-bar">
+      <input id="searchInput" type="search" placeholder="Search channels, aliases, countries…" autocomplete="off" aria-label="Search channels" />
       <select id="countryFilter" aria-label="Filter by country">
         <option value="all">All Countries</option>
       </select>
+      <select id="languageFilter" aria-label="Filter by language">
+        <option value="all">All Languages</option>
+      </select>
+      <select id="qualityFilter" aria-label="Filter by quality">
+        <option value="all">Any quality</option>
+        <option value="4K">4K</option>
+        <option value="1080p">1080p</option>
+        <option value="720p">720p</option>
+        <option value="576p">576p</option>
+        <option value="480p">480p</option>
+      </select>
+      <select id="sortSelect" aria-label="Sort channels">
+        <option value="priority">Sort: Recommended</option>
+        <option value="name">Sort: Name A–Z</option>
+        <option value="quality">Sort: Best quality</option>
+        <option value="streams">Sort: Most streams</option>
+      </select>
+      <label class="check-label"><input id="radioOnly" type="checkbox" /> Radio only</label>
     </div>
-  </nav>
 
-  <nav id="categoryTabs" class="tabs-wrap" aria-label="Category tabs">
-    <div class="tabs-scroll">
-      <button class="tab active" data-category="all">All</button>
-      <button class="tab" data-category="Bangladeshi">🇧🇩 BD</button>
-      <button class="tab" data-category="News">News</button>
-      <button class="tab" data-category="Sports">Sports</button>
-      <button class="tab" data-category="Entertainment">Entertainment</button>
-      <button class="tab" data-category="Music">Music</button>
-      <button class="tab" data-category="Kids">Kids</button>
-      <button class="tab" data-category="Religious">Religious</button>
-      <button class="tab" data-category="Documentary">Documentary</button>
-      <button class="tab" data-category="Movies">Movies</button>
-      <button class="tab" data-category="favorites">⭐ Favorites</button>
-    </div>
-  </nav>
+    <nav id="categoryTabs" class="tabs-wrap inline-tabs" aria-label="Category tabs">
+      <div class="tabs-scroll" id="categoryTabsScroll"></div>
+    </nav>
 
-  <main class="container">
-    <div class="status-bar">
-      <span id="resultCount">Loading…</span>
-      <span id="lastWatchedLabel" class="muted-text"></span>
-    </div>
     <section id="channelGrid" class="channel-grid" aria-live="polite"></section>
-  </main>
+  </section>
+
+  <section id="countries" class="container section-block">
+    <div class="section-head"><h2>Countries</h2><span class="muted-text" id="countrySummary"></span></div>
+    <div id="countryGrid" class="directory-grid"></div>
+  </section>
+
+  <section id="categories" class="container section-block">
+    <div class="section-head"><h2>Categories</h2><span class="muted-text" id="categorySummary"></span></div>
+    <div id="categoryGrid" class="directory-grid"></div>
+  </section>
+
+  <section id="guide" class="container section-block">
+    <div class="section-head"><h2>TV Guide</h2><span class="muted-text">Programme times in Asia/Dhaka</span></div>
+    <div id="guideRoot">
+      <p class="muted-text">The guide loads on demand so the channel directory stays fast.</p>
+      <button id="guideLoadBtn" class="btn btn-watch btn-inline" type="button">Load TV Guide</button>
+    </div>
+  </section>
+
+  <section id="recent" class="container section-block">
+    <div class="section-head"><h2>Recently Watched</h2><button id="clearRecentBtn" class="btn btn-inline-ghost" type="button">Clear history</button></div>
+    <div id="recentList" class="recent-list">
+      <p class="empty-msg">Channels you watch will appear here.</p>
+    </div>
+  </section>
+
+  <section id="playlists" class="container section-block">
+    <div class="section-head"><h2>Playlist Manager</h2><span class="muted-text">Stored only in this browser</span></div>
+    <div id="playlistManagerRoot"></div>
+  </section>
+
+  <section id="about" class="container section-block">
+    <div class="section-head"><h2>About &amp; Maintenance Status</h2></div>
+    <div id="statusDashboard" class="dashboard">
+      <p class="empty-msg">Loading maintenance status…</p>
+    </div>
+    <div class="about-text">
+      <p>IPTV is a static website (no permanently running server). A GitHub Actions maintenance pipeline refreshes the channel database daily, verifies every stream link twice a day, rebuilds the TV Guide every six hours, and deploys the result to Cloudflare Pages. Stream health shown here is the latest automated check published with this site — it is not live probing from your browser.</p>
+      <p>Only publicly available, free-to-view streams are published. Tokenized, DRM-protected, credential-based and subscription-only links are excluded by policy; uncertain items are kept in a review queue instead of being published.</p>
+      <p>Playlists: <a href="playlist.m3u" download>playlist.m3u</a> (one preferred stream per channel) · <a href="playlist-all.m3u" download>playlist-all.m3u</a> (all stream variants) · Guide: <a href="epg.xml">epg.xml</a></p>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <p>Built with ❤️ by <a href="https://mdmarufhossen71.site" target="_blank" rel="noopener">Md Maruf Hossen</a> &bull; <a href="https://github.com/MdMarufHossen71/IPTV" target="_blank" rel="noopener">GitHub</a></p>
-    <p class="footer-sources">Data aggregated from 15+ open-source IPTV repositories, including <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a>, <a href="https://github.com/Rakib49/Rakibiptv" target="_blank" rel="noopener">Rakibiptv</a>, <a href="https://github.com/Free-TV/IPTV" target="_blank" rel="noopener">Free-TV</a>, <a href="https://github.com/fanmingming/live" target="_blank" rel="noopener">fanmingming</a>, and more.</p>
+    <p class="footer-sources">Channel data and metadata: <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org/iptv</a> and <a href="https://github.com/iptv-org/api" target="_blank" rel="noopener">iptv-org/api</a> (Unlicense), plus two manually curated official BTV streams. See SOURCES.md in the repository for full attribution.</p>
   </footer>
 
   <template id="channelCardTemplate">
@@ -80,17 +152,20 @@
         <img class="channel-logo" alt="" loading="lazy" />
         <span class="logo-fallback-text"></span>
         <span class="live-badge">LIVE</span>
-        <span class="status-dot" title="Checking…"></span>
+        <span class="status-dot" title="Unverified"></span>
+        <span class="streams-badge" title="Available streams"></span>
+        <span class="quality-badge"></span>
       </div>
       <div class="card-body">
         <h3 class="channel-name"></h3>
         <div class="channel-meta">
           <span class="cat-badge"></span>
           <span class="country-badge"></span>
+          <span class="lang-badge"></span>
         </div>
         <div class="card-actions">
           <button class="btn btn-watch" type="button">▶ Watch</button>
-          <button class="btn btn-fav" type="button" title="Add to favorites">☆</button>
+          <button class="btn btn-fav" type="button" title="Add to favorites" aria-label="Toggle favorite">☆</button>
           <button class="btn btn-share" type="button" title="Copy link">🔗</button>
         </div>
       </div>
@@ -99,6 +174,8 @@
 
   <script src="assets/js/channels.js"></script>
   <script src="assets/js/verify.js"></script>
+  <script src="assets/js/guide.js"></script>
+  <script src="assets/js/playlists.js"></script>
   <script src="assets/js/app.js"></script>
 </body>
 </html>
