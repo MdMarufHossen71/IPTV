@@ -4,11 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IPTV Player</title>
+  <meta name="description" content="Watch live TV in your browser with automatic stream failover from the IPTV catalog." />
+  <meta name="theme-color" content="#0d0d0d" />
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
   <link rel="alternate icon" href="assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/manifest.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <style>
     .player-page { padding: 12px 14px 48px; max-width: 1400px; margin: 0 auto; }
@@ -16,34 +20,52 @@
                 border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; font-size: 0.85rem;
                 margin-bottom: 14px; transition: border-color var(--transition), color var(--transition); }
     .back-btn:hover { border-color: var(--accent); color: var(--text); }
-
     .player-layout { display: grid; gap: 14px; grid-template-columns: 1fr; }
     @media (min-width: 1000px) { .player-layout { grid-template-columns: 2fr 1fr; } }
-
     .player-panel { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
-    .plyr-wrap { background: #000; aspect-ratio: 16/9; }
-    video { width: 100%; height: 100%; }
+    .video-wrap { background: #000; aspect-ratio: 16/9; position: relative; }
+    video { width: 100%; height: 100%; display: block; background: #000; }
+    .player-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 12px; background: #111; border-top: 1px solid var(--border); }
+    .player-controls .ctrl-btn { border: 1px solid var(--border); background: #222; color: var(--text); border-radius: 8px; min-width: 40px; min-height: 38px; padding: 6px 10px; cursor: pointer; font-size: 0.9rem; }
+    .player-controls .ctrl-btn:hover { border-color: var(--accent); }
+    .player-controls input[type="range"] { accent-color: var(--accent); }
+    .volume-range { width: 90px; }
+    .seek-row { flex: 1 1 180px; display: flex; align-items: center; gap: 8px; min-width: 160px; }
+    .seek-range { flex: 1; }
+    .time-label { color: var(--muted); font-size: 0.78rem; white-space: nowrap; }
     .player-info { padding: 14px; }
     .player-channel-name { font-size: 1.2rem; font-weight: 700; margin: 0 0 6px; }
     .player-channel-desc { color: var(--muted); font-size: 0.88rem; margin: 0 0 10px; }
-    .player-meta { display: flex; gap: 8px; flex-wrap: wrap; }
-    .error-msg { color: #ef4444; font-size: 0.88rem; margin-top: 10px; min-height: 20px; }
-
+    .player-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .error-msg { color: #ef4444; font-size: 0.9rem; margin-top: 10px; min-height: 22px; }
+    .stream-status-text { color: var(--muted); font-size: 0.85rem; margin-top: 6px; min-height: 20px; }
+    .stream-box { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 12px; }
+    .stream-box h3 { font-size: 0.95rem; margin: 0 0 8px; }
+    .stream-select-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+    .stream-list { display: grid; gap: 6px; max-height: 220px; overflow-y: auto; }
+    .stream-row { display: flex; gap: 8px; align-items: center; width: 100%; text-align: left; background: #222; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; color: var(--text); cursor: pointer; font-size: 0.82rem; }
+    .stream-row:hover { border-color: var(--accent); }
+    .stream-row.active { border-color: var(--accent); background: var(--accent-dim); }
+    .stream-row.failed { opacity: 0.55; }
+    .stream-row .stream-meta { color: var(--muted); margin-left: auto; white-space: nowrap; }
     .sidebar { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; }
     .sidebar h3 { margin: 0 0 12px; font-size: 1rem; }
-    .related-list { display: grid; gap: 8px; max-height: 480px; overflow-y: auto; }
+    .related-list { display: grid; gap: 8px; max-height: 520px; overflow-y: auto; }
     .related-item { background: #222; border: 1px solid var(--border); border-radius: 8px; padding: 10px;
-                    cursor: pointer; display: flex; align-items: center; gap: 10px; font-size: 0.85rem;
-                    transition: border-color var(--transition), background var(--transition); }
+                    cursor: pointer; display: flex; align-items: center; gap: 10px; font-size: 0.85rem; color: var(--text);
+                    transition: border-color var(--transition), background var(--transition); text-align: left; width: 100%; }
     .related-item:hover { border-color: var(--accent); background: var(--card-hover); }
     .related-logo { width: 36px; height: 36px; object-fit: contain; border-radius: 4px; background: #111; flex-shrink: 0; }
     .related-name { font-weight: 500; }
+    .epg-now-next { margin-top: 10px; font-size: 0.88rem; color: var(--muted); }
+    .epg-now-next strong { color: var(--text); }
+    .shortcuts-hint { color: var(--muted); font-size: 0.78rem; margin-top: 8px; }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <div class="brand-logo">📺</div>
+      <div class="brand-logo" aria-hidden="true">📺</div>
       <div class="brand-text">
         <span class="brand-name">IPTV</span>
         <span class="brand-sub">Player</span>
@@ -52,25 +74,57 @@
   </header>
 
   <div class="player-page">
-    <a class="back-btn" href="index.html">← Back</a>
+    <a class="back-btn" href="index.html">← Back to channels</a>
 
     <div class="player-layout">
-      <section class="player-panel">
-        <div class="plyr-wrap">
-          <video id="livePlayer" playsinline controls></video>
+      <section class="player-panel" aria-label="Video player">
+        <div class="video-wrap" id="videoWrap">
+          <video id="livePlayer" playsinline preload="metadata"></video>
         </div>
+
+        <div class="player-controls" role="group" aria-label="Playback controls">
+          <button id="prevBtn" class="ctrl-btn" type="button" title="Previous channel ([)">⏮</button>
+          <button id="playPauseBtn" class="ctrl-btn" type="button" title="Play / pause (Space)">▶</button>
+          <button id="nextBtn" class="ctrl-btn" type="button" title="Next channel (])">⏭</button>
+          <button id="muteBtn" class="ctrl-btn" type="button" title="Mute (M)">🔊</button>
+          <input id="volumeRange" class="volume-range" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume" />
+          <div class="seek-row">
+            <input id="seekRange" class="seek-range" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek position" />
+            <span id="timeLabel" class="time-label">LIVE</span>
+          </div>
+          <button id="pipBtn" class="ctrl-btn" type="button" title="Picture-in-picture (P)">🗗</button>
+          <button id="fullscreenBtn" class="ctrl-btn" type="button" title="Fullscreen (F)">⛶</button>
+          <button id="retryBtn" class="ctrl-btn" type="button" title="Retry current stream">↻ Retry</button>
+        </div>
+
         <div class="player-info">
           <h2 class="player-channel-name" id="playerName">Loading…</h2>
           <p class="player-channel-desc" id="playerDesc"></p>
           <div class="player-meta">
             <span class="cat-badge" id="playerCat"></span>
             <span class="country-badge" id="playerCountry"></span>
+            <span class="lang-badge" id="playerLang"></span>
+            <span class="quality-badge" id="playerQuality"></span>
           </div>
-          <p class="error-msg" id="errorMsg"></p>
+          <p class="epg-now-next" id="epgNowNext"></p>
+          <p class="error-msg" id="errorMsg" role="alert"></p>
+          <p class="stream-status-text" id="streamStatusText" role="status"></p>
+          <p class="shortcuts-hint">Shortcuts: Space play/pause · M mute · F fullscreen · P picture-in-picture · ←/→ volume · [ ] previous/next channel</p>
+
+          <div class="stream-box" id="streamBox">
+            <h3>Streams for this channel</h3>
+            <div class="stream-select-row">
+              <label for="streamSelect" class="muted-text">Source:</label>
+              <select id="streamSelect" aria-label="Select stream source"></select>
+              <span id="streamCountLabel" class="muted-text"></span>
+            </div>
+            <div id="streamList" class="stream-list" role="list"></div>
+            <p class="muted-text" id="streamSourceInfo"></p>
+          </div>
         </div>
       </section>
 
-      <aside class="sidebar">
+      <aside class="sidebar" id="relatedPanel">
         <h3>Related Channels</h3>
         <div id="relatedList" class="related-list"></div>
       </aside>
@@ -82,9 +136,7 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.14/dist/hls.min.js"></script>
-  <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
   <script src="assets/js/channels.js"></script>
-  <script src="assets/js/verify.js"></script>
   <script src="assets/js/player.js"></script>
 </body>
 </html>

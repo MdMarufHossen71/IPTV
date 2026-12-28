@@ -1,86 +1,97 @@
-/**
- * verify.js — background stream health checker.
+/* Stream-status display backed by the published health reports.
  *
- * Runs after the page renders. For each channel card already in the DOM,
- * fires a HEAD request (5 s timeout). Updates the status-dot colour in
- * real time. If primary URL fails, tries fallback_urls in order and
- * updates channel.url to the first working one so the player uses it.
+ * The previous version of this file probed every stream from the visitor's
+ * browser with mode:"no-cors" and treated any opaque response as success.
+ * That was unreliable (CORS/opaque responses prove nothing about playback)
+ * and is removed. Health now comes from the server-side GitHub Actions
+ * checker (scripts/check_streams.py), published as
+ * reports/stream-status.json. Browsers only *display* that evidence; they
+ * do not claim to verify third-party streams themselves.
  */
+(function (global) {
+  "use strict";
 
-const STREAM_TIMEOUT_MS = 6000;
+  var reportPromise = null;
+  var healthByUrl = {};
 
-async function testStream(url) {
-  try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), STREAM_TIMEOUT_MS);
-    const resp = await fetch(url, {
-      method: "HEAD",
-      signal: controller.signal,
-      mode: "no-cors",   // avoids CORS pre-flight for cross-origin m3u8 hosts
-    });
-    clearTimeout(timer);
-    // no-cors gives opaque response (status=0) which we treat as reachable
-    return true;
-  } catch {
-    return false;
+  function loadHealthReport() {
+    if (!reportPromise) {
+      reportPromise = global.IptvData.loadOptionalJson("reports/stream-status.json").then(function (report) {
+        healthByUrl = {};
+        if (report && report.streams && typeof report.streams === "object") {
+          Object.keys(report.streams).forEach(function (url) {
+            healthByUrl[url] = report.streams[url];
+            var entry = report.streams[url];
+            if (entry && entry.stream_id) healthByUrl[entry.stream_id] = entry;
+          });
+        }
+        return report;
+      });
+    }
+    return reportPromise;
   }
-}
 
-async function loadWithFallback(channel) {
-  const urls = [channel.url, ...(channel.fallback_urls || [])];
-  for (const url of urls) {
-    const ok = await testStream(url);
-    if (ok) {
-      channel.url = url;      // mutate in-place so player picks it up
-      return url;
+  function healthForStream(stream) {
+    if (!stream) return null;
+    return healthByUrl[stream.url] || healthByUrl[stream.stream_id] || null;
+  }
+
+  function availabilityLabel(status) {
+    switch (status) {
+      case "available":
+        return "Available";
+      case "offline":
+        return "Offline";
+      case "degraded":
+        return "Degraded";
+      default:
+        return "Unverified";
     }
   }
-  return null;
-}
 
-/**
- * Called by app.js after cards are rendered.
- * @param {Array} channels — the loaded channel objects (live references)
- */
-function startStreamVerification(channels) {
-  // stagger checks so we don't slam the network all at once
-  channels.forEach((channel, idx) => {
-    setTimeout(async () => {
-      const dot = document.querySelector(`.status-dot[data-id="${channel.id}"]`);
-      const card = document.querySelector(`.channel-card[data-id="${channel.id}"]`);
-      const workingUrl = await loadWithFallback(channel);
+  function dotClassForChannel(channel) {
+    var status = channel.channel_availability && channel.channel_availability.status;
+    if (status === "available") return "live";
+    if (status === "offline") return "dead";
+    if (status === "degraded") return "degraded";
+    return "";
+  }
 
-      if (!dot) return;
+  /* Annotate already-rendered cards with report-backed status dots.
+   * If no report exists yet, dots stay neutral ("unverified") instead of
+   * inventing a live result. */
+  function annotateCards(channels) {
+    return loadHealthReport().then(function () {
+      var byId = {};
+      (channels || []).forEach(function (channel) {
+        byId[channel.id] = channel;
+      });
+      document.querySelectorAll("[data-channel-id]").forEach(function (card) {
+        var channel = byId[card.getAttribute("data-channel-id")];
+        var dot = card.querySelector(".status-dot");
+        if (!channel || !dot) return;
+        dot.className = "status-dot " + dotClassForChannel(channel);
+        dot.title =
+          availabilityLabel(channel.channel_availability && channel.channel_availability.status) +
+          " · " +
+          channel.stream_count +
+          " stream(s)";
+      });
+    });
+  }
 
-      if (workingUrl) {
-        dot.classList.add("live");
-        dot.title = "Stream reachable";
-      } else {
-        dot.classList.add("dead");
-        dot.title = "Stream unavailable";
-        channel.status = "offline";
+  /* Backward-compatible name used by the old app: previously this probed
+   * streams in the browser. It now only applies the published report. */
+  function startStreamVerification(channels) {
+    return annotateCards(channels);
+  }
 
-        if (card) {
-          card.classList.add("offline");
-          // add overlay label if not already there
-          if (!card.querySelector(".offline-label")) {
-            const lw = card.querySelector(".card-logo-wrap");
-            if (lw) {
-              const label = document.createElement("span");
-              label.className = "offline-label";
-              label.textContent = "Stream Unavailable";
-              lw.appendChild(label);
-            }
-          }
-          // disable watch button
-          const watchBtn = card.querySelector(".btn-watch");
-          if (watchBtn) {
-            watchBtn.disabled = true;
-            watchBtn.textContent = "Unavailable";
-            watchBtn.style.opacity = "0.5";
-          }
-        }
-      }
-    }, idx * 120);   // 120 ms stagger between each check
-  });
-}
+  global.IptvVerify = {
+    loadHealthReport: loadHealthReport,
+    healthForStream: healthForStream,
+    annotateCards: annotateCards,
+    startStreamVerification: startStreamVerification,
+    availabilityLabel: availabilityLabel,
+  };
+  global.startStreamVerification = startStreamVerification;
+})(window);

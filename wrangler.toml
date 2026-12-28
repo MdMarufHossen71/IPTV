@@ -1,0 +1,23 @@
+# Cloudflare Pages configuration for the IPTV static site.
+#
+# Primary hosting: Cloudflare Pages (free plan). GitHub remains the source
+# of truth for code and generated data.
+#
+# Two deployment paths are supported (same _site artifact):
+#   1. GitHub Actions (recommended for automated data commits):
+#      scripts/stage_site.py builds _site, then `wrangler pages deploy`
+#      runs in the maintenance workflows using repository secrets
+#      CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID (never hardcoded).
+#   2. Cloudflare Dashboard Git integration connected to this repository:
+#      set Build output directory = _site and build command =
+#      `python3 scripts/stage_site.py` (production branch: main).
+#      Preview deployments are created automatically for feature branches
+#      and pull requests by Cloudflare's GitHub app.
+#
+# Do not proxy third-party streams through Cloudflare Workers: this
+# project serves only static files (HTML/CSS/JS/JSON/M3U/EPG). Workers,
+# KV, D1 or R2 can be added later if a real backend requirement appears.
+
+name = "iptv"
+pages_build_output_dir = "_site"
+compatibility_date = "2026-12-27"

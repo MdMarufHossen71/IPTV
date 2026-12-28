@@ -1,0 +1,118 @@
+{
+  "schema_version": 3,
+  "generated_at": "2026-12-28T04:13:29Z",
+  "pages_url": "https://MdMarufHossen71.github.io/IPTV/",
+  "timezone": "Asia/Dhaka",
+  "channel_count": 94,
+  "bd_channel_count": 9,
+  "country_count": 18,
+  "category_count": 16,
+  "language_count": 19,
+  "counts_by_country": {
+    "US": 44,
+    "IN": 10,
+    "BD": 9,
+    "UK": 8,
+    "FR": 6,
+    "CA": 3,
+    "CN": 2,
+    "DE": 2,
+    "SA": 1,
+    "QA": 1,
+    "KR": 1,
+    "JP": 1,
+    "TR": 1,
+    "ES": 1,
+    "AT": 1,
+    "AU": 1,
+    "IT": 1,
+    "ZA": 1
+  },
+  "counts_by_category": {
+    "News": 21,
+    "Sports": 10,
+    "Kids": 9,
+    "Documentary": 8,
+    "Music": 8,
+    "Entertainment": 6,
+    "Movies": 6,
+    "Lifestyle": 6,
+    "Comedy": 5,
+    "General": 4,
+    "Religious": 3,
+    "Weather": 3,
+    "Business": 2,
+    "Travel": 1,
+    "Animation": 1,
+    "Family": 1
+  },
+  "counts_by_language": {
+    "English": 78,
+    "Bengali": 11,
+    "Hindi": 5,
+    "Spanish": 3,
+    "Chinese": 3,
+    "Russian": 2,
+    "Turkish": 2,
+    "French": 2,
+    "Tamil": 2,
+    "Korean": 1,
+    "Arabic": 1,
+    "Indonesian": 1,
+    "Japanese": 1,
+    "Italian": 1,
+    "Bulgarian": 1,
+    "Czech": 1,
+    "Hungarian": 1,
+    "Portuguese": 1,
+    "Malayalam": 1
+  },
+  "health_counts": {
+    "unverified": 7,
+    "available": 80,
+    "degraded": 7
+  },
+  "stream_status_counts": {
+    "broken": 19,
+    "hls_valid": 2,
+    "playable": 273,
+    "unsupported": 22,
+    "reachable": 2,
+    "geo_restricted": 34,
+    "unverified": 2
+  },
+  "total_streams": 354,
+  "last_sync_at": "2026-12-28T04:13:29Z",
+  "playlists": {
+    "standard": "playlist.m3u",
+    "all_streams": "playlist-all.m3u"
+  },
+  "sources": [
+    {
+      "name": "iptv-org/api",
+      "url": "https://github.com/iptv-org/api",
+      "license": "Unlicense",
+      "role": "Channel metadata, logos, categories, languages and blocklist",
+      "channels": 94
+    },
+    {
+      "name": "iptv-org/iptv",
+      "url": "https://github.com/iptv-org/iptv",
+      "license": "Unlicense",
+      "role": "Public IPTV stream URLs",
+      "channels": 92
+    },
+    {
+      "name": "BTV official live streams",
+      "url": "https://www.btvlive.gov.bd/",
+      "license": "Public broadcaster website",
+      "role": "Manually curated official BTV National / BTV World streams",
+      "channels": 2
+    }
+  ],
+  "epg": {
+    "url": "epg.xml",
+    "json": "data/epg.json",
+    "timezone": "Asia/Dhaka"
+  }
+}

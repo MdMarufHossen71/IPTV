@@ -1,0 +1,18 @@
+{
+  "description": "Approved XMLTV sources for the compact EPG build. Only programmes for channels in the published catalog are kept; the full upstream guides are never committed to git.",
+  "timezone": "Asia/Dhaka",
+  "sources": [
+    {
+      "name": "BroadcastAtlas",
+      "url": "https://broadcastatlas.com/guide.xml.gz",
+      "enabled": true,
+      "license": "See https://broadcastatlas.com/ (programme metadata filtered to catalog channels)"
+    },
+    {
+      "name": "EPG.Kanya US (optional)",
+      "url": "https://epg.kanya.io/us/guide.xml.gz",
+      "enabled": false,
+      "license": "Community guide listed by iptv-org/epg GUIDES.md; enable only if US guide coverage is needed"
+    }
+  ]
+}
