@@ -131,6 +131,53 @@ fine — they deploy the same `_site` artifact.
    secrets above exist, the site is only deployed wherever you manually
    verified it (e.g. a local preview or the legacy GitHub Pages URL).
 
+### 3A. Fixing a failed Pages build ("Missing entry-point to Worker script or to assets directory")
+
+Observed failure (2026-12-28): the Pages project `iptv` was running the
+Git-integration build command `npx wrangler deploy`, which is the
+*Workers* command. Wrangler 4 then failed with:
+
+```
+✘ [ERROR] Missing entry-point to Worker script or to assets directory
+```
+
+Cause: a Pages asset project must be built as static files and uploaded
+with `wrangler pages deploy` (or a build command that produces `_site`),
+never `wrangler deploy`. `wrangler.toml` must not contain a `main`
+entry-point for this project.
+
+Fix (owner action, one time) — use exactly one authoritative pipeline:
+
+**Option 1 (recommended): GitHub Actions is authoritative; disconnect Git
+builds.** Cloudflare Dashboard → Workers & Pages → `iptv` → Settings →
+General → **Connect to Git** → disconnect (or, if available, disable
+automatic production builds). Then all production deploys go through
+`.github/workflows/deploy.yml` / the maintenance workflows using
+`wrangler pages deploy _site`. Preview builds from Git are lost; if you
+need previews, keep Git integration but choose Option 2.
+
+**Option 2: keep Git integration but correct its build.**
+Dashboard → `iptv` → **Settings** → **Builds and deployments** (or
+**Builds**):
+- Build command: `python3 scripts/stage_site.py`
+- Build output directory: `_site`
+- Production branch: `main`
+Do **not** use `npx wrangler deploy` here. If both Git and Actions deploy
+production, disable one of them to avoid duplicate/racing deployments.
+
+Local verification of the same command:
+
+```
+python scripts/stage_site.py
+python scripts/validate_site.py
+npx wrangler@4.177.0 pages deploy _site --project-name=iptv --branch=main
+```
+
+The deploy script also fails fast if `_site/index.html`, `player.html`,
+`channels.json`, both playlists, `epg.xml`, `data/catalog.json`,
+`assets/js/player.js` or `assets/css/style.css` are missing, and fails if
+`CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` are absent.
+
 ### Optional GitHub Pages backup
 
 Set repository variable `ENABLE_GITHUB_PAGES=true` to additionally deploy

@@ -19,5 +19,7 @@
 # KV, D1 or R2 can be added later if a real backend requirement appears.
 
 name = "iptv"
-pages_build_output_dir = "_site"
 compatibility_date = "2026-12-27"
+# Deployment paths pass the output directory explicitly
+# (`wrangler pages deploy _site ...` or the dashboard Build output
+# directory = _site), so no pages_build_output_dir is declared here.
