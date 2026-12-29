@@ -33,7 +33,7 @@
         "last_successful_check": null,
         "failure_count": 4,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": true,
         "stale": false,
         "sources": [
@@ -83,8 +83,8 @@
     "priority": 100,
     "status": "offline",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "offline",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -172,7 +172,7 @@
         "last_successful_check": null,
         "failure_count": 4,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": true,
         "stale": false,
         "sources": [
@@ -221,8 +221,8 @@
     "priority": 100,
     "status": "offline",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "offline",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -312,7 +312,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -362,7 +362,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -460,7 +460,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -509,8 +509,8 @@
     "priority": 90,
     "status": "offline",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "offline",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -608,7 +608,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -657,8 +657,8 @@
     "priority": 90,
     "status": "offline",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "offline",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -756,7 +756,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -805,7 +805,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -903,7 +903,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -951,9 +951,9 @@
     "priority": 90,
     "status": "live",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 1
     },
     "source": "iptv-org",
@@ -1036,7 +1036,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1074,7 +1074,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1123,7 +1123,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -1239,7 +1239,7 @@
         "last_successful_check": null,
         "failure_count": 1,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1288,8 +1288,8 @@
     "priority": 90,
     "status": "degraded",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "degraded",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -1387,7 +1387,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1437,7 +1437,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -1541,7 +1541,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1579,7 +1579,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1617,7 +1617,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1655,7 +1655,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1693,7 +1693,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1731,7 +1731,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1781,7 +1781,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 5,
       "total_streams": 6
     },
@@ -1901,7 +1901,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -1949,9 +1949,9 @@
     "priority": 60,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 1
     },
     "source": "iptv-org",
@@ -2037,7 +2037,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2076,7 +2076,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2115,7 +2115,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2154,7 +2154,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2205,7 +2205,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 4
     },
@@ -2325,7 +2325,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2363,7 +2363,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2412,7 +2412,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -2514,7 +2514,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2552,7 +2552,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2602,7 +2602,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 2
     },
@@ -2707,7 +2707,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2745,7 +2745,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2783,7 +2783,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2821,7 +2821,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2859,7 +2859,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -2908,7 +2908,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 5,
       "total_streams": 5
     },
@@ -3036,7 +3036,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3080,7 +3080,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3124,7 +3124,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3168,7 +3168,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3230,7 +3230,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 4
     },
@@ -3364,7 +3364,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3402,7 +3402,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3440,7 +3440,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3478,7 +3478,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3518,7 +3518,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3556,7 +3556,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3594,7 +3594,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3632,7 +3632,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3672,7 +3672,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3713,7 +3713,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3754,7 +3754,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3795,7 +3795,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -3845,8 +3845,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 7,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 8,
       "total_streams": 12
     },
     "source": "iptv-org",
@@ -3979,7 +3979,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4017,7 +4017,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4055,7 +4055,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4091,7 +4091,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4129,7 +4129,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4167,7 +4167,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4205,7 +4205,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4243,7 +4243,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4281,7 +4281,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4319,7 +4319,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4357,7 +4357,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4395,7 +4395,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4444,7 +4444,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 12,
       "total_streams": 12
     },
@@ -4564,7 +4564,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4602,7 +4602,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4651,7 +4651,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -4755,7 +4755,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4794,7 +4794,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4833,7 +4833,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -4884,7 +4884,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -5009,7 +5009,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5047,7 +5047,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5085,7 +5085,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5134,7 +5134,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -5254,7 +5254,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5292,7 +5292,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5341,7 +5341,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -5453,7 +5453,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5491,7 +5491,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5529,7 +5529,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5567,7 +5567,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5605,7 +5605,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5643,7 +5643,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5681,7 +5681,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5719,7 +5719,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5757,7 +5757,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5795,7 +5795,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5833,7 +5833,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5871,7 +5871,7 @@
         "last_successful_check": null,
         "failure_count": 1,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -5921,8 +5921,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 10,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 11,
       "total_streams": 12
     },
     "source": "iptv-org",
@@ -6044,7 +6044,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6082,7 +6082,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6122,7 +6122,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6162,7 +6162,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6200,7 +6200,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6250,8 +6250,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 3,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 4,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -6372,7 +6372,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6449,7 +6449,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -6540,7 +6540,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6579,7 +6579,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6618,7 +6618,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6659,7 +6659,7 @@
         "last_successful_check": null,
         "failure_count": 1,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6712,7 +6712,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 4
     },
@@ -6834,7 +6834,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6872,7 +6872,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -6921,7 +6921,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -7032,7 +7032,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7070,7 +7070,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7108,7 +7108,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7146,7 +7146,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7184,7 +7184,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7222,7 +7222,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7260,7 +7260,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7309,7 +7309,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 7,
       "total_streams": 7
     },
@@ -7431,7 +7431,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7469,7 +7469,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7507,7 +7507,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7545,7 +7545,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7594,7 +7594,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 4
     },
@@ -7717,7 +7717,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7755,7 +7755,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7793,7 +7793,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7831,7 +7831,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7869,7 +7869,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -7918,7 +7918,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 5,
       "total_streams": 5
     },
@@ -8036,7 +8036,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8085,7 +8085,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -8179,7 +8179,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8217,7 +8217,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8255,7 +8255,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8293,7 +8293,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8331,7 +8331,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8369,7 +8369,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8407,7 +8407,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8445,7 +8445,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8483,7 +8483,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8521,7 +8521,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8559,7 +8559,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8597,7 +8597,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8647,7 +8647,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 12,
       "total_streams": 12
     },
@@ -8772,7 +8772,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8810,7 +8810,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8850,7 +8850,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -8899,8 +8899,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 2,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 3,
       "total_streams": 3
     },
     "source": "iptv-org",
@@ -9024,7 +9024,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9062,7 +9062,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9100,7 +9100,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9138,7 +9138,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9174,7 +9174,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9212,7 +9212,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9250,7 +9250,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9300,7 +9300,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 7,
       "total_streams": 7
     },
@@ -9422,7 +9422,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9471,8 +9471,8 @@
     "priority": 55,
     "status": "offline",
     "health": {
-      "status": "unverified",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "status": "offline",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 0,
       "total_streams": 1
     },
@@ -9556,7 +9556,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9604,9 +9604,9 @@
     "priority": 55,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 1
     },
     "source": "iptv-org",
@@ -9690,7 +9690,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9728,7 +9728,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9766,7 +9766,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9815,7 +9815,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -9936,7 +9936,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -9974,7 +9974,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10012,7 +10012,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10061,7 +10061,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -10181,7 +10181,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10219,7 +10219,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10268,7 +10268,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -10371,7 +10371,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10409,7 +10409,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10447,7 +10447,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10497,8 +10497,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 3
     },
     "source": "iptv-org",
@@ -10615,7 +10615,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10664,7 +10664,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -10746,7 +10746,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10795,7 +10795,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -10882,7 +10882,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10920,7 +10920,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -10960,7 +10960,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11000,7 +11000,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11038,7 +11038,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11087,8 +11087,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 3,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 5,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -11208,7 +11208,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11246,7 +11246,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11284,7 +11284,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11333,7 +11333,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -11453,7 +11453,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11491,7 +11491,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11541,7 +11541,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 2
     },
@@ -11643,7 +11643,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11692,7 +11692,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -11776,7 +11776,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11814,7 +11814,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -11863,8 +11863,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -11963,7 +11963,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12012,7 +12012,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -12098,7 +12098,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12138,7 +12138,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12186,9 +12186,9 @@
     "priority": 54,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -12285,7 +12285,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12335,7 +12335,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -12419,7 +12419,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12468,9 +12468,9 @@
     "priority": 54,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 1
     },
     "source": "iptv-org",
@@ -12557,7 +12557,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12595,7 +12595,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12633,7 +12633,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12671,7 +12671,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12709,7 +12709,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12749,7 +12749,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12798,8 +12798,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 5,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 6,
       "total_streams": 6
     },
     "source": "iptv-org",
@@ -12928,7 +12928,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -12975,7 +12975,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13022,7 +13022,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13063,7 +13063,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13110,7 +13110,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13173,8 +13173,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 2,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 5,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -13301,7 +13301,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13339,7 +13339,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13377,7 +13377,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13415,7 +13415,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13455,7 +13455,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13495,7 +13495,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13544,8 +13544,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 3,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 6,
       "total_streams": 6
     },
     "source": "iptv-org",
@@ -13669,7 +13669,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13707,7 +13707,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13743,7 +13743,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13781,7 +13781,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13819,7 +13819,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13857,7 +13857,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13895,7 +13895,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -13944,8 +13944,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 6,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 7,
       "total_streams": 7
     },
     "source": "iptv-org",
@@ -14065,7 +14065,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14103,7 +14103,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14143,7 +14143,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14193,7 +14193,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 3
     },
@@ -14314,7 +14314,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14350,7 +14350,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14403,7 +14403,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 2
     },
@@ -14488,9 +14488,9 @@
       "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
       "https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8",
       "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurbanit-samsungit/playlist.m3u8",
-      "https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8",
-      "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8",
-      "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8"
+      "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
+      "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8",
+      "https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8"
     ],
     "streams": [
       {
@@ -14521,7 +14521,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14561,7 +14561,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14601,7 +14601,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14641,7 +14641,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14681,7 +14681,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14721,7 +14721,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14761,7 +14761,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14801,7 +14801,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14843,7 +14843,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:12:31Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -14854,6 +14854,82 @@
           }
         ],
         "host": "cdn-ue1-prod.tsv2.amagi.tv"
+      },
+      {
+        "stream_id": "TraceUrban.fr::aa24b17f8fc800c3",
+        "url": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
+        "source_repository": "iptv-org/iptv",
+        "source_name": "iptv-org/iptv",
+        "source_url": "https://github.com/iptv-org/iptv",
+        "quality": "1080p",
+        "resolution": "",
+        "language": "fra",
+        "languages": [
+          "fra"
+        ],
+        "region": "AfricaFranco",
+        "feed_id": "AfricaFranco",
+        "protocol": "hls",
+        "priority": 0,
+        "configured_priority": 0,
+        "trust": "community",
+        "labels": [],
+        "status": "unverified",
+        "verification_level": "none",
+        "latency_ms": null,
+        "last_checked": null,
+        "last_successful_check": null,
+        "failure_count": 0,
+        "first_discovered": "2026-12-29T11:00:00Z",
+        "last_seen": "2026-12-29T11:00:00Z",
+        "pinned": false,
+        "stale": false,
+        "sources": [
+          {
+            "source_repository": "iptv-org/iptv",
+            "source_name": "iptv-org/iptv",
+            "source_url": "https://github.com/iptv-org/iptv"
+          }
+        ],
+        "host": "channels.trace.plus"
+      },
+      {
+        "stream_id": "TraceUrban.fr::5c3590d55bba10f4",
+        "url": "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8",
+        "source_repository": "iptv-org/iptv",
+        "source_name": "iptv-org/iptv",
+        "source_url": "https://github.com/iptv-org/iptv",
+        "quality": "1080p",
+        "resolution": "",
+        "language": "eng",
+        "languages": [
+          "eng"
+        ],
+        "region": "InternationalHD",
+        "feed_id": "InternationalHD",
+        "protocol": "hls",
+        "priority": 0,
+        "configured_priority": 0,
+        "trust": "community",
+        "labels": [],
+        "status": "unverified",
+        "verification_level": "none",
+        "latency_ms": null,
+        "last_checked": null,
+        "last_successful_check": null,
+        "failure_count": 0,
+        "first_discovered": "2026-12-29T11:00:00Z",
+        "last_seen": "2026-12-29T11:00:00Z",
+        "pinned": false,
+        "stale": false,
+        "sources": [
+          {
+            "source_repository": "iptv-org/iptv",
+            "source_name": "iptv-org/iptv",
+            "source_url": "https://github.com/iptv-org/iptv"
+          }
+        ],
+        "host": "channels.trace.plus"
       },
       {
         "stream_id": "TraceUrban.fr::c7f90ae4da91a4e9",
@@ -14881,89 +14957,9 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:12:31Z",
-        "pinned": false,
-        "stale": true,
-        "sources": [
-          {
-            "source_repository": "iptv-org/iptv",
-            "source_name": "iptv-org/iptv",
-            "source_url": "https://github.com/iptv-org/iptv"
-          }
-        ],
-        "host": "channels.trace.plus",
-        "error_class": "http_forbidden"
-      },
-      {
-        "stream_id": "TraceUrban.fr::b7941c4c3706f083",
-        "url": "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8",
-        "source_repository": "iptv-org/iptv",
-        "source_name": "iptv-org/iptv",
-        "source_url": "https://github.com/iptv-org/iptv",
-        "quality": "1080p",
-        "resolution": "",
-        "language": "fra",
-        "languages": [
-          "fra"
-        ],
-        "region": "SouthernAfrica",
-        "feed_id": "SouthernAfrica",
-        "protocol": "hls",
-        "priority": 0,
-        "configured_priority": 0,
-        "trust": "community",
-        "labels": [],
-        "status": "unsupported",
-        "verification_level": "none",
-        "latency_ms": 598,
-        "last_checked": "2026-12-29T10:00:00Z",
-        "last_successful_check": null,
-        "failure_count": 0,
-        "first_discovered": "2026-12-28T04:12:31Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
-        "sources": [
-          {
-            "source_repository": "iptv-org/iptv",
-            "source_name": "iptv-org/iptv",
-            "source_url": "https://github.com/iptv-org/iptv"
-          }
-        ],
-        "host": "channels.trace.plus",
-        "error_class": "http_forbidden"
-      },
-      {
-        "stream_id": "TraceUrban.fr::a5e8641272fddcc9",
-        "url": "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8",
-        "source_repository": "iptv-org/iptv",
-        "source_name": "iptv-org/iptv",
-        "source_url": "https://github.com/iptv-org/iptv",
-        "quality": "1080p",
-        "resolution": "",
-        "language": "eng",
-        "languages": [
-          "eng",
-          "fra",
-          "por"
-        ],
-        "region": "HD",
-        "feed_id": "HD",
-        "protocol": "hls",
-        "priority": 0,
-        "configured_priority": 0,
-        "trust": "community",
-        "labels": [],
-        "status": "unsupported",
-        "verification_level": "none",
-        "latency_ms": 823,
-        "last_checked": "2026-12-29T10:00:00Z",
-        "last_successful_check": null,
-        "failure_count": 0,
-        "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:12:31Z",
-        "pinned": false,
-        "stale": true,
         "sources": [
           {
             "source_repository": "iptv-org/iptv",
@@ -14979,9 +14975,9 @@
     "channel_availability": {
       "status": "available",
       "working_streams": 9,
-      "degraded_streams": 3,
+      "degraded_streams": 1,
       "repeatedly_broken_streams": 0,
-      "unverified_streams": 0,
+      "unverified_streams": 2,
       "total_streams": 12,
       "freshness_hours": 72,
       "offline_failure_threshold": 3
@@ -15015,8 +15011,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 7,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 9,
       "total_streams": 12
     },
     "source": "iptv-org",
@@ -15140,7 +15136,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15183,7 +15179,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15238,9 +15234,9 @@
     "priority": 54,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -15341,7 +15337,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15381,7 +15377,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15430,8 +15426,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -15532,7 +15528,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15572,7 +15568,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15621,8 +15617,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -15725,7 +15721,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15765,7 +15761,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15808,14 +15804,14 @@
     "feed_id": "SD",
     "upstream_id": "VevoCountry.us",
     "official_website": "https://pluto.tv/en/live-tv/vevo-country",
-    "stream_trust": "community",
+    "stream_trust": "fast",
     "is_radio": false,
     "priority": 54,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -15916,7 +15912,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -15954,7 +15950,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16003,7 +15999,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -16106,7 +16102,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16144,7 +16140,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16182,7 +16178,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16231,7 +16227,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -16355,7 +16351,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16393,7 +16389,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16431,7 +16427,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16469,7 +16465,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16509,7 +16505,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16549,7 +16545,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16601,8 +16597,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 4,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 6,
       "total_streams": 6
     },
     "source": "iptv-org",
@@ -16724,7 +16720,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16762,7 +16758,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16802,7 +16798,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16842,7 +16838,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16882,7 +16878,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -16931,8 +16927,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 2,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 5,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -17053,7 +17049,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17091,7 +17087,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17129,7 +17125,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17169,7 +17165,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17212,14 +17208,14 @@
     "feed_id": "SD",
     "upstream_id": "AntiquesRoadTrip.us",
     "official_website": "https://pluto.tv/en/live-tv/antiques-road-trip",
-    "stream_trust": "community",
+    "stream_trust": "fast",
     "is_radio": false,
     "priority": 52,
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 4,
       "total_streams": 4
     },
     "source": "iptv-org",
@@ -17340,7 +17336,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17378,7 +17374,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17416,7 +17412,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17452,7 +17448,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17501,7 +17497,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 4
     },
@@ -17622,7 +17618,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17660,7 +17656,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17700,7 +17696,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17749,8 +17745,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 2,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 3,
       "total_streams": 3
     },
     "source": "iptv-org",
@@ -17867,7 +17863,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -17916,7 +17912,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -18000,7 +17996,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18038,7 +18034,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18087,8 +18083,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -18191,7 +18187,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18229,7 +18225,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18267,7 +18263,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18305,7 +18301,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18354,7 +18350,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 4
     },
@@ -18484,7 +18480,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18522,7 +18518,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18560,7 +18556,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18598,7 +18594,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18636,7 +18632,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18674,7 +18670,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18712,7 +18708,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18750,7 +18746,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18788,7 +18784,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18826,7 +18822,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18864,7 +18860,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18902,7 +18898,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -18951,7 +18947,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 12,
       "total_streams": 12
     },
@@ -19067,7 +19063,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19118,7 +19114,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -19202,7 +19198,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19240,7 +19236,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19291,7 +19287,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 2
     },
@@ -19398,7 +19394,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19436,7 +19432,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19474,7 +19470,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19512,7 +19508,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19550,7 +19546,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19590,7 +19586,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19630,7 +19626,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19667,20 +19663,20 @@
       "eng"
     ],
     "language": "English",
-    "quality": "1080p",
+    "quality": "720p",
     "format": "hls",
     "tvg_id": "FoxWeather.us",
     "feed_id": "SD",
     "upstream_id": "FoxWeather.us",
     "official_website": "https://www.foxweather.com/",
-    "stream_trust": "fast",
+    "stream_trust": "official",
     "is_radio": false,
     "priority": 52,
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 5,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 7,
       "total_streams": 7
     },
     "source": "iptv-org",
@@ -19808,7 +19804,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19846,7 +19842,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19884,7 +19880,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19922,7 +19918,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19960,7 +19956,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -19998,7 +19994,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20036,7 +20032,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20074,7 +20070,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20112,7 +20108,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20150,7 +20146,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20188,7 +20184,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20237,7 +20233,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 11,
       "total_streams": 11
     },
@@ -20360,7 +20356,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20398,7 +20394,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20436,7 +20432,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20474,7 +20470,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20512,7 +20508,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20562,7 +20558,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 4,
       "total_streams": 5
     },
@@ -20683,7 +20679,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20721,7 +20717,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20759,7 +20755,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20808,7 +20804,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 3
     },
@@ -20939,7 +20935,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -20977,7 +20973,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21015,7 +21011,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21053,7 +21049,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21091,7 +21087,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21129,7 +21125,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21167,7 +21163,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21217,8 +21213,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 5,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 7,
       "total_streams": 7
     },
     "source": "iptv-org",
@@ -21335,7 +21331,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21384,7 +21380,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -21470,7 +21466,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21510,7 +21506,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21551,20 +21547,20 @@
       "tam"
     ],
     "language": "English",
-    "quality": "396P",
+    "quality": "1080p",
     "format": "hls",
     "tvg_id": "NDTVGoodTimes.in",
     "feed_id": "SD",
     "upstream_id": "NDTVGoodTimes.in",
     "official_website": "https://www.mygoodtimes.in/",
-    "stream_trust": "community",
+    "stream_trust": "fast",
     "is_radio": false,
     "priority": 52,
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 1,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 2,
       "total_streams": 2
     },
     "source": "iptv-org",
@@ -21665,7 +21661,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21714,9 +21710,9 @@
     "priority": 52,
     "status": "live",
     "health": {
-      "status": "degraded",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 0,
+      "status": "available",
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 1,
       "total_streams": 1
     },
     "source": "iptv-org",
@@ -21797,7 +21793,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21846,7 +21842,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 1,
       "total_streams": 1
     },
@@ -21940,7 +21936,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -21978,7 +21974,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22016,7 +22012,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22054,7 +22050,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22092,7 +22088,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22130,7 +22126,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22168,7 +22164,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22206,7 +22202,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22244,7 +22240,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22282,7 +22278,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22320,7 +22316,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22358,7 +22354,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22407,7 +22403,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 12,
       "total_streams": 12
     },
@@ -22531,7 +22527,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22569,7 +22565,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22607,7 +22603,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22645,7 +22641,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22683,7 +22679,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22721,7 +22717,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22771,7 +22767,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 5,
       "total_streams": 6
     },
@@ -22891,7 +22887,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22929,7 +22925,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -22978,7 +22974,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -23080,7 +23076,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23118,7 +23114,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23167,7 +23163,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 2,
       "total_streams": 2
     },
@@ -23272,7 +23268,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23308,7 +23304,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23346,7 +23342,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23386,7 +23382,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23426,7 +23422,7 @@
         "last_successful_check": null,
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23476,8 +23472,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 3,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 4,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -23598,7 +23594,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23636,7 +23632,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23676,7 +23672,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23716,7 +23712,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23765,8 +23761,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 2,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 4,
       "total_streams": 4
     },
     "source": "iptv-org",
@@ -23888,7 +23884,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23926,7 +23922,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -23964,7 +23960,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24002,7 +23998,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24042,7 +24038,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24091,8 +24087,8 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
-      "working_streams": 4,
+      "checked_at": "2026-12-29T10:00:00Z",
+      "working_streams": 5,
       "total_streams": 5
     },
     "source": "iptv-org",
@@ -24213,7 +24209,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24251,7 +24247,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24289,7 +24285,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24327,7 +24323,7 @@
         "last_successful_check": null,
         "failure_count": 3,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24377,7 +24373,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 3,
       "total_streams": 4
     },
@@ -24507,7 +24503,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24545,7 +24541,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24583,7 +24579,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24621,7 +24617,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24659,7 +24655,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24697,7 +24693,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24735,7 +24731,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24773,7 +24769,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24811,7 +24807,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24849,7 +24845,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24887,7 +24883,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24925,7 +24921,7 @@
         "last_successful_check": "2026-12-29T10:00:00Z",
         "failure_count": 0,
         "first_discovered": "2026-12-28T04:03:25Z",
-        "last_seen": "2026-12-28T04:13:29Z",
+        "last_seen": "2026-12-29T11:00:00Z",
         "pinned": false,
         "stale": false,
         "sources": [
@@ -24974,7 +24970,7 @@
     "status": "live",
     "health": {
       "status": "available",
-      "checked_at": "2026-12-28T04:11:31Z",
+      "checked_at": "2026-12-29T10:00:00Z",
       "working_streams": 12,
       "total_streams": 12
     },
