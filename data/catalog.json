@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T11:00:00Z",
+  "generated_at": "2026-12-30T10:00:00Z",
   "pages_url": "https://iptv.pages.dev/",
   "timezone": "Asia/Dhaka",
   "channel_count": 94,
@@ -69,12 +69,13 @@
   },
   "health_counts": {
     "offline": 5,
-    "available": 88,
+    "unverified": 1,
+    "available": 87,
     "degraded": 1
   },
   "stream_status_counts": {
-    "broken": 14,
-    "playable": 323,
+    "broken": 16,
+    "playable": 321,
     "unsupported": 11,
     "reachable": 2,
     "hls_valid": 1,
@@ -82,7 +83,7 @@
     "geo_restricted": 1
   },
   "total_streams": 354,
-  "last_sync_at": "2026-12-29T11:00:00Z",
+  "last_sync_at": "2026-12-30T10:00:00Z",
   "playlists": {
     "standard": "playlist.m3u",
     "all_streams": "playlist-all.m3u"
