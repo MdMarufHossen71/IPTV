@@ -1,42 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T21:00:00Z",
+  "generated_at": "2026-12-30T10:00:00Z",
   "checker_version": "2.0.0",
   "note": "playable = HLS playlist (or media response) plus at least one referenced segment reachable; video decoding is not tested. hls_valid = playlist valid but segment probe failed/not applicable. reachable = HTTP response without playable media validation.",
   "channels_checked": 94,
   "streams_checked": 354,
   "status_counts": {
     "unsupported": 13,
-    "broken": 17,
-    "playable": 319,
-    "hls_valid": 2,
+    "broken": 16,
+    "playable": 321,
     "reachable": 2,
+    "hls_valid": 1,
     "geo_restricted": 1
   },
   "channel_availability_counts": {
     "offline": 5,
+    "unverified": 1,
     "available": 87,
-    "degraded": 1,
-    "unverified": 1
+    "degraded": 1
   },
   "error_class_counts": {
     "http_forbidden": 10,
     "tls_failure": 2,
-    "http_404": 4,
+    "http_404": 5,
     "unexpected_content": 2,
     "http_500": 1,
     "connection_refused": 1,
     "http_400": 2,
-    "connection_error": 2,
     "timeout": 4,
     "dns_failure": 1,
     "geo_restricted": 1,
     "http_auth_required": 1
   },
   "latency_ms": {
-    "min": 20,
-    "max": 10649,
-    "avg": 445
+    "min": 14,
+    "max": 10721,
+    "avg": 446
   },
   "report_files": [
     "reports/stream-status.json",
