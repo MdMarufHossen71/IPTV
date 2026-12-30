@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_at": "2026-12-30T10:00:00Z",
   "timezone": "Asia/Dhaka",
-  "elapsed_seconds": 0.9,
+  "elapsed_seconds": 0.2,
   "sources": [
     {
       "name": "BroadcastAtlas",
@@ -13,7 +13,7 @@
       "programmes_seen": 30673,
       "matched_channels": 69,
       "error": "",
-      "from_cache": false
+      "from_cache": true
     }
   ],
   "matched_channels": 69,
