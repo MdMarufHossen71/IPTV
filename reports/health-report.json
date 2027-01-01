@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:00:00Z",
+  "generated_at": "2027-01-01T10:00:00Z",
   "checker_version": "2.0.0",
   "note": "playable = HLS playlist (or media response) plus at least one referenced segment reachable; video decoding is not tested. hls_valid = playlist valid but segment probe failed/not applicable. reachable = HTTP response without playable media validation.",
   "channels_checked": 94,
   "streams_checked": 354,
   "status_counts": {
     "unsupported": 13,
-    "playable": 323,
-    "broken": 15,
+    "broken": 13,
+    "playable": 325,
     "reachable": 2,
     "geo_restricted": 1
   },
@@ -23,17 +23,16 @@
     "http_404": 4,
     "unexpected_content": 2,
     "http_500": 1,
-    "connection_refused": 1,
-    "timeout": 4,
     "http_400": 2,
     "dns_failure": 1,
+    "timeout": 3,
     "geo_restricted": 1,
     "http_auth_required": 1
   },
   "latency_ms": {
-    "min": 39,
-    "max": 10758,
-    "avg": 481
+    "min": 17,
+    "max": 10743,
+    "avg": 394
   },
   "report_files": [
     "reports/stream-status.json",
